@@ -7,7 +7,7 @@
 * [Command White List](Command-White-List)
 
 ## Custom Capabilities
-* Logging and Javascript Console
+* [Logging and Javascript console](Logging)
 * Remote Inspection
 
 ## Server API
