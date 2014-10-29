@@ -34,7 +34,7 @@ driver = new RemoteWebDriver(new URL(hubURL), capability);
 **Python**
 ```python
 CAPS = {
-"browserName": "chrome",
+"browserName": "qtwebkit",
         "version": "",
         "platform": "ANY",
         "javascriptEnabled": True,
