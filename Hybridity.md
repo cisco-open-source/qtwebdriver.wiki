@@ -1,0 +1,170 @@
+By default WebDriver can drive HTML based UIs and QWebViews. 
+Since 1.0.0 WebDriver can drive widget based UIs and QWidgets views.
+Since 1.1.0 WebDriver can drive QML based UIs and QDeclarativeViews.
+Since 1.2.0 WebDriver can drive QGraphicsWebViews.
+
+### Navigation Principles & View Transitions
+When navigating to an URL WebDriver will do the following checks:
+* If the current view is compatible with the requested content then use it
+* Otherwise apply the view transition policy to the current view
+* Then create a view of a type that is compatible with the requested content
+
+### View Transition Policy
+When WebDriver detects the requested URL is not compatible with the current view it will apply the defined transition policy before attempting to create a compatible view
+
+e.g: to close all previous views
+
+``` cpp
+webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTransitionAction_CloseOldView());
+```
+
+### Native UIs
+<table>
+<tr><th></th><th>HTML</th><th>Widget</th><th>QML</th></tr>
+<tr><td>Compatible views</td><td>QWebViews	</td><td>QWidgets	</td><td>QDeclarativeViews</td></tr>
+<tr><td>Supported URL scheme</td><td><ul><li>html://</li><li>file://</li><li>etc...</li></ul></td><td>qtwidget://<widget class></td><td>any qml file URL</td></tr>
+<tr><td>UI source</td><td><pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h1&gt;My First Heading&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></td><td><pre>
+&lt;MainWindow name="WD_native"&gt;
+&lt;QLineEdit id="InputText"/&gt;
+&lt;QPushButton id="PushButton"/&gt;
+&lt;QPushButton id="PushButton2"/&gt;
+&lt;QWidget id="Frame"&gt;
+&lt;QPushButton id="FrameButton"/&gt;
+&lt;QPushButton id="FrameButton2"/&gt;
+&lt;/QWidget&gt;
+&lt;/MainWindow&gt;</pre></td><td><pre>
+&lt;QDeclarativeView&gt;
+&lt;Rectangle id="theRectangle"/&gt;
+&lt;Rectangle id="theRectangle2"/&gt;
+&lt;/QDeclarativeView&gt;
+</pre></td></tr>
+<tr><td>Locator strategies</td>
+<td>
+<ul>
+<li>id
+<li>linkText
+<li>partialLinkText
+<li>name
+<li>tagName
+<li>className
+<li>cssSelector
+<li>xpath
+</ul>
+</td>
+<td>
+<ul>
+<li>id
+<li>name
+<li>tagName
+<li>className
+<li>xpath 
+</ul>
+</td>
+<td>
+<ul>
+<li>id
+<li>tagName
+<li>className
+<li>xpath*
+</ul>
+*: Since "id" attribute is not programatically accessible, to enable lookup by id, define "objectName" in QML.
+</td></tr>
+</table>
+	
+### Hybrid UIs
+Hybrid UI are made of different type of content. e.g: html inside widget, QML inside widget, etc... 
+
+In the hybrid UI above (a WebView and andother menu widgets), WebDriver will consider there are 2 document roots (cf http://www.w3.org/TR/webdriver/#defining-window-and-frame):
+
+The "source" for this type of UI would look like this:
+
+``` xml
+<!- Main window, a window handle -> 
+<MainWindow name="WD_native" elementId=":qtw:5bc59415"> 
+  <QLineEdit id="InputText" elementId=":qtw:7c5c413e"/> 
+  <QPushButton id="PushButton" elementId=":qtw:002e6aa8"/> 
+  <QPushButton id="PushButton2" elementId=":qtw:68a743bf"/> 
+  <QWidget id="Frame" elementId=":qtw:155c2ecd"> 
+    <QPushButton id="FrameButton" elementId=":qtw:5067ef6e"/> 
+    <QPushButton id="FrameButton2" elementId=":qtw:3e34e310"/> 
+  </QWidget> 
+ 
+  <!- Embedded web window, another window handle -> 
+  <QWebView elementId=":qtw:5135c3c1"/> 
+</MainWindow>
+```
+Handles to the windows roots will be returned by org.openqa.selenium.WebDriver.getWindowHandles().
+
+In this case it will return:
+* 1 handle for the main window
+* 1 handle for the web view
+Each window can be navigated to with WebDriver.switchTo().window(handle), then WebDriver will work relatively to the focused window.  
+e.g:
+``` java
+public class Test extends TestCase {
+    QtWebKitDriver driver;
+    String hubURL = "http://localhost:9517";
+ 
+    @Override
+    protected void setUp() throws Exception {
+        super.setUp();
+        DesiredCapabilities capability = new DesiredCapabilities();
+ 
+        //Start WebDriver by reusing existing widget UI
+        capability.setCapability("browserStartWindow", "*");
+        driver = new QtWebKitDriver(new URL(hubURL), capability);
+    }
+ 
+    public void test() throws InterruptedException, IOException {
+        //First the current window is the browser window (i.e: widget root)
+        String rootWindowHandle = driver.getWindowHandle();
+        System.out.println("Browser window handle is " + rootWindowHandle);
+ 
+        //Assert there are 2 windows, one for the widget root, one for the web documents in each tab
+        Set<String> windowHandles = driver.getWindowHandles();
+        assertTrue(windowHandles.size() == 2);
+ 
+        //Select http
+        String httpHandle = selectWindow("http");
+        assertNotNull(httpHandle);
+ 
+        //Then navigate html as usual
+        WebElement elt = driver.findElement(By.xpath("//html/body"));
+    }
+ 
+    private String selectWindow(String protocol) {
+        Set<String> windowHandles = driver.getWindowHandles();
+ 
+        for (Iterator<String> iterator = windowHandles.iterator(); iterator.hasNext();) {
+            String w = iterator.next();
+            driver.switchTo().window(w);
+            if (driver.getCurrentUrl().startsWith(protocol))
+                return w;
+        }
+        return null;
+    }
+}
+```
+
+View Support 
+ 	Qt4	Qt5
+QWidget	Y	Y
+QWebView	Y	Y
+QDeclarativeView	Y	Y
+QDeclarativeWebView	Y	N (see note1)
+QGraphicsWebView	Y	Y
+note 1: 
+
+Support of webview in Quick2 requires suport for multiprocess web views available in Webkit2 or QWebEngine.
+
+Porting WebDriver on Webkit2 requires considerable effort
+Porting WebDriver on QtWebEngine is easier but QtWebEngine not stable at this time
+Consequently this feature will be provided when QWebEngine is available
