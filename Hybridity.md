@@ -83,7 +83,7 @@ webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTrans
 ### Hybrid UIs
 Hybrid UI are made of different type of content. e.g: html inside widget, QML inside widget, etc... 
 
-![hybrid UI](https://raw.githubusercontent.com/wiki/cisco-open-source/qtwebdriver/wikiImages/hybrid.png)
+![hybrid UI](https://raw.githubusercontent.com/wiki/cisco-open-source/qtwebdriver/wikiImages/hybrid2.png)
 In the hybrid UI above (a WebView and andother menu widgets), WebDriver will consider there are 2 document roots (cf http://www.w3.org/TR/webdriver/#defining-window-and-frame):
 
 The "source" for this type of UI would look like this:
