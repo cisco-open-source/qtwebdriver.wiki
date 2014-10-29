@@ -1,5 +1,5 @@
 ## Commands
-* Element screenshot
+* [Element Screenshot](Element-Screenshot)
 * Key Input Management
 * [Media Control](Media-Control)
 * Mobile Devices
