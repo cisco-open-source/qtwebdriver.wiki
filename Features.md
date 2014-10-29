@@ -15,6 +15,6 @@
 * Server LifeCycle and Startup Options
 
 ## Navigation (HTML/Widget/QML/etc...)
-* Native Views & Hybridity
+* [Native Views & Hybridity](Hybridity)
 * [View Instance Selection](View-Instance-Selection)
 * ViewFactory
