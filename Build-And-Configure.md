@@ -1,0 +1,47 @@
+# Build
+* Clone https://github.com/cisco-open-source/qtwebdriver.git
+* Required tools: Python 2.7.2+
+
+Example build in Ubuntu
+* Uninstall gyp provided by Ubuntu:  
+``` shell
+    $ sudo apt-get remove gyp
+```
+* Clone gyp and install it:  
+``` shell
+    $ git clone https://chromium.googlesource.com/external/gyp.git
+    $ sudo apt-get install python-pip
+    $ sudo pip install setuptools
+    $ cd ./gyp
+    $ sudo python setup.py install
+```
+    
+* Install dependencies:  
+``` shell
+    $ sudo apt-get install g++
+```
+
+* Create a configuration file wd.gypi, e.g:
+``` shell
+$ cat wd.gypi
+{
+'variables': {
+    'QT5': '1', # change to '0' to disable Qt5
+    'WD_CONFIG_QWIDGET_BASE': '1', # 1 to support widget or hybrid web
+    'WD_CONFIG_WEBKIT': '1', #1 to support Web views
+    'WD_CONFIG_QUICK': '1', #1 to support QML
+    'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Otherwise CISCO_MONGOOSE paths below will be needed
+    'WD_CONFIG_PLAYER': '0', #Set to 1 if qtmultimedia should be built. In case of Hawaii Cisco profile, set to 0
+    'QT_INC_PATH': '<\!(/bin/echo \-n $QT_DIR/include)',
+    'QT_BIN_PATH': '<\!(/bin/echo \-n $QT_DIR/bin)',
+    'QT_LIB_PATH': '<\!(/bin/echo \-n $QT_DIR/lib)'
+ },
+}
+```
+* Build:
+``` shell
+    $ ./build.sh ./out release desktop
+```
+
+# Configure
+See src/Test/main.cc for an example to configure/launch WebDriver
