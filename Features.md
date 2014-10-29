@@ -17,5 +17,5 @@
 
 ## Navigation (HTML/Widget/QML/etc...)
 * Native Views & Hybridity
-* View Instance Selection
+* [View Instance Selection](https://github.com/cisco-open-source/qtwebdriver/wiki/View-Instance-Selection)
 * ViewFactory
