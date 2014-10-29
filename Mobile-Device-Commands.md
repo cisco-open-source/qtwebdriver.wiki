@@ -9,7 +9,7 @@ Mobile device commands are implemented or emulated for all (QML/HTML/Widget) vie
 * Orientation support (since 1.2.0)
 * Multitouch support(since 1.2.0)
 
-See the below commands and org.openqa.selenium.qtwebkit.QtWebKitDriver.getMultiTouch()
+See the below commands and `org.openqa.selenium.qtwebkit.QtWebKitDriver.getMultiTouch()`
 
 <table>
     <tr>
