@@ -14,6 +14,7 @@ Get the files in the web directory:
 ### Demo Application
 Cisco WebDriverJS comes with an demo application (WebDriverJsDemo.html) wich can be used to perform manual testing. 
 
+
 The UI includes the following elements:
 
 * WebDriver url and port:
