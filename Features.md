@@ -4,7 +4,7 @@
 * [Media Control](Media-Control)
 * Mobile Devices
 * WebDriverJS
-* [Command White List](https://github.com/cisco-open-source/qtwebdriver/wiki/Command-White-List)
+* [Command White List](Command-White-List)
 * Sessions
 
 ## Custom Capabilities
@@ -17,5 +17,5 @@
 
 ## Navigation (HTML/Widget/QML/etc...)
 * Native Views & Hybridity
-* [View Instance Selection](https://github.com/cisco-open-source/qtwebdriver/wiki/View-Instance-Selection)
+* [View Instance Selection](View-Instance-Selection)
 * ViewFactory
