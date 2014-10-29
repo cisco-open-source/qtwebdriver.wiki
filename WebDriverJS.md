@@ -17,41 +17,42 @@ Cisco WebDriverJS comes with an demo application (WebDriverJsDemo.html) wich can
 
 The UI includes the following elements:
 
-* WebDriver url and port:
+* WebDriver url and port:  
 Specifies the IP and port of the WebDriver
-* Web Page
+* Web Page:  
 Specifies the url to open. Can be empty, see GET
-* GET
-Request the WebDriver to open the URL specified in the "Web Page" field. 
-If "WebPage" is blank
-If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated
-otherwise a new session will be created and a new web view created with blank content
-Otherwise
-If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated
-otherwise a new session will be created and a new web view created with the specified URL content
-* Source
+* GET:  
+Request the WebDriver to open the URL specified in the "Web Page" field.   
+If "WebPage" is blank:  
+  If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated  
+  otherwise a new session will be created and a new web view created with blank content
+Otherwise  
+  If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated
+  otherwise a new session will be created and a new web view created with the specified URL content
+* Source:  
 See Remote Visualizer
-* Screenshot
+* Screenshot:  
 Downloads a screenshot of the current WebDriver window
-* Logs
+* Logs:  
 Downloads the specified WebDriver log ("browser", i.e JS console or "driver") 
-* Find by
+* Find by:  
 ![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
-Looks up and element by id, name, tagname or xpath
+Looks up and element by id, name, tagname or xpath.  
 If found, extra controls, are displayed to interact with the element
 
 * A Keyboard
-* List window handles
+* List window handles:  
 Lists the window handles managed by the current session
-* Choose window
+* Choose window:  
 Switched the current window to the selected handle. The "WebPage" fiels is updated with the window URL
 This is useful when dealing with composite UIs (web in widgets, inner frames, etc...)
-* Set window size
+* Set window size:  
 Resizes the current window
-* Disable click events
+* Disable click events:  
 Click events disabled in Visualizer. See Remote Visualizer
-* Quit
+* Quit:  
 Quits the current session
+
 ### Remote Visualizer
 Clicking on the "Source" button above  will popup a window that mirrors the current window
 
