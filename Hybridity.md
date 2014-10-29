@@ -1,3 +1,4 @@
+(Also see http://cisco-open-source.github.io/qtwebdriver/page_views.html)
 By default WebDriver can drive HTML based UIs and QWebViews. 
 Since 1.0.0 WebDriver can drive widget based UIs and QWidgets views.
 Since 1.1.0 WebDriver can drive QML based UIs and QDeclarativeViews.
