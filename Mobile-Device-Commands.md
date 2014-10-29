@@ -60,7 +60,7 @@ Potential Errors:
     </tr>
 </table>
 ***
-Support Matrix
+### Support Matrix
 
 <table>
     <tr>
@@ -149,4 +149,4 @@ Support Matrix
     </tr>
 </table>
 
-See org.openqa.selenium.qtwebkit.QtWebKitDriver class for client side APIs.
+See `org.openqa.selenium.qtwebkit.QtWebKitDriver` class for client side APIs.
