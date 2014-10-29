@@ -1,0 +1,21 @@
+## Commands
+* Element screenshot
+* Key Input Management
+* Media Control
+* Mobile Devices
+* WebDriverJS
+* White List 
+* Sessions
+
+## Custom Capabilities
+* Logging and Javascript Console
+* Remote Inspection
+
+## Server API
+* Command Customization
+* Server LifeCycle and Startup Options
+
+## Navigation (HTML/Widget/QML/etc...)
+* Native Views & Hybridity
+* View Instance Selection
+* ViewFactory
