@@ -2,7 +2,7 @@
 * [Element Screenshot](Element-Screenshot)
 * Key Input Management
 * [Media Control](Media-Control)
-* Mobile Devices
+* [Mobile Devices](Mobile-Device-Commands)
 * WebDriverJS
 * [Command White List](Command-White-List)
 * Sessions
