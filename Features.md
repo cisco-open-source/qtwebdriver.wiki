@@ -12,4 +12,4 @@
 
 ## Navigation (HTML/Widget/QML)
 * [Hybridity](Hybridity)
-* [View Selection](View-Instance-Selection)
+* [View Selection](View-Selection)
