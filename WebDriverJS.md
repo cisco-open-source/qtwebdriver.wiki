@@ -60,12 +60,24 @@ The interaction on the "visualization" popup will be forwarded to the actual Web
 This can be used to perfrom interactive testing of gestures, mouse movements etc..
 
 The WebDriver command is:
-
-/session/:sessionId/-cisco-visualizer-source
-GET /session/:sessionId/-cisco-visualizer-source 
+<table>
+    <tr>
+        <th>/session/:sessionId/-cisco-visualizer-source</th>
+    </tr>
+    <tr>
+        <td>GET /session/:sessionId/-cisco-visualizer-source </td>
+    </tr>
+    <tr>
+        <td>
+        <pre>
 Get a deep copy of the current page source
 URL Parameters: 
-:sessionId - ID of the session to route the command toReturns: The current page source. 
+    :sessionId - ID of the session to route the command toReturns: The current page source. 
 Potential Errors: 
-NoSuchWindow - If the currently selected window has been closed. 
+    NoSuchWindow - If the currently selected window has been closed. 
+        </pre>
+        </td>
+    </tr>
+</table>
+
 It is also availble through org.openqa.selenium.qtwebkit.QtWebKitDriver.getVisualizerSource().
