@@ -83,7 +83,7 @@ webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTrans
 ### Hybrid UIs
 Hybrid UI are made of different type of content. e.g: html inside widget, QML inside widget, etc... 
 
-![hybrid UI](https://raw.githubusercontent.com/wiki/cisco-open-source/qtwebdriver/wikiImages/hybrid2.png)
+![hybrid UI](https://raw.githubusercontent.com/wiki/cisco-open-source/qtwebdriver/wikiImages/hybrid.png)
 In the hybrid UI above (a WebView and andother menu widgets), WebDriver will consider there are 2 document roots (cf http://www.w3.org/TR/webdriver/#defining-window-and-frame):
 
 The "source" for this type of UI would look like this:
@@ -103,12 +103,12 @@ The "source" for this type of UI would look like this:
   <QWebView elementId=":qtw:5135c3c1"/> 
 </MainWindow>
 ```
-Handles to the windows roots will be returned by org.openqa.selenium.WebDriver.getWindowHandles().
+Handles to the windows roots will be returned by `org.openqa.selenium.WebDriver.getWindowHandles()`.
 
 In this case it will return:
 * 1 handle for the main window
 * 1 handle for the web view
-Each window can be navigated to with WebDriver.switchTo().window(handle), then WebDriver will work relatively to the focused window.  
+Each window can be navigated to with `WebDriver.switchTo().window(handle)`, then WebDriver will work relatively to the focused window.  
 e.g:
 ``` java
 public class Test extends TestCase {
