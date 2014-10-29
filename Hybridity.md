@@ -154,17 +154,14 @@ public class Test extends TestCase {
 }
 ```
 
-View Support 
- 	Qt4	Qt5
-QWidget	Y	Y
-QWebView	Y	Y
-QDeclarativeView	Y	Y
-QDeclarativeWebView	Y	N (see note1)
-QGraphicsWebView	Y	Y
-note 1: 
-
-Support of webview in Quick2 requires suport for multiprocess web views available in Webkit2 or QWebEngine.
-
-Porting WebDriver on Webkit2 requires considerable effort
-Porting WebDriver on QtWebEngine is easier but QtWebEngine not stable at this time
-Consequently this feature will be provided when QWebEngine is available
+### View Support matrix
+<table>
+<tr><th></th><th>Qt4</th><th>Qt5</th></tr>
+<tr><td>QWidget</td><td>Y</td><td>Y</td></tr>
+<tr><td>QWebView</td><td>Y</td><td>Y</td></tr>
+<tr><td>QDeclarativeView</td><td>Y</td><td>Y</td></tr>
+<tr><td>QDeclarativeWebView</td><td>Y</td><td>N (see note 1)</td></tr>
+<tr><td>QGraphicsWebView</td><td>Y</td><td>Y</td></tr>
+<table>
+note 1: Support of webview in Quick2 requires suport for multiprocess web views available in Webkit2 or QWebEngine.  
+This feature will be provided when QWebEngine is available
