@@ -1,6 +1,4 @@
 WebDriver support mobile devices commands and is ported to mobile platforms
-
-### Mobile commands
 Mobile device commands are implemented or emulated for all (QML/HTML/Widget) view types:
 
 * TouchClick - send QTouchEvent and QMouseEvent
