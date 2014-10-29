@@ -13,4 +13,3 @@
 ## Navigation (HTML/Widget/QML/etc...)
 * [Native Views & Hybridity](Hybridity)
 * [View Instance Selection](View-Instance-Selection)
-* [ViewFactory](ViewFactory)
