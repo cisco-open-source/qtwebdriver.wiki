@@ -10,6 +10,6 @@
 * [Logging and Javascript console](Logging)
 * Remote Inspection
 
-## Navigation (HTML/Widget/QML/etc...)
+## Navigation (HTML/Widget/QML)
 * [Hybridity](Hybridity)
 * [View Selection](View-Instance-Selection)
