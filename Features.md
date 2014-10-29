@@ -10,10 +10,6 @@
 * [Logging and Javascript console](Logging)
 * Remote Inspection
 
-## Server API
-* Command Customization
-* Server LifeCycle and Startup Options
-
 ## Navigation (HTML/Widget/QML/etc...)
 * [Native Views & Hybridity](Hybridity)
 * [View Instance Selection](View-Instance-Selection)
