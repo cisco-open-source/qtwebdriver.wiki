@@ -3,7 +3,7 @@
 * Key Input Management
 * [Media Control](Media-Control)
 * [Mobile Devices](Mobile-Device-Commands)
-* WebDriverJS
+* [WebDriverJS](WebDriverJS)
 * [Command White List](Command-White-List)
 
 ## Custom Capabilities
