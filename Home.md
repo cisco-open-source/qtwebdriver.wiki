@@ -14,7 +14,7 @@ This project's objectives were not only to address this issue, but also to exten
 
 QtWebDriver enables Selenium clients to control and navigate seamlessly between HTML5, QML, Widget and Scene-based UIs, or any hybrid thereof.
 
-## Quick Navigation
+## Links
 
 ### [Build and Configure](Build-And-Configure)
 
