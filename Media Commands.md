@@ -35,7 +35,7 @@ The following commands have been added:
         <th>/session/:sessionId/element/:id/-cisco-player-element/state</th>
     </tr>
     <tr>
-        <td>GET /session/:sessionId/element/:id/-CISCO-player-element/state </td>
+        <td>GET /session/:sessionId/element/:id/-cisco-player-element/state </td>
     </tr>
     <tr>
         <td>
@@ -56,7 +56,7 @@ Potential Errors:
         </td>
     </tr>
     <tr>
-        <td>POST /session/:sessionId/element/:id/-CISCO-player-element/state</td>
+        <td>POST /session/:sessionId/element/:id/-cisco-player-element/state</td>
     </tr>
     <tr>
         <td>
@@ -81,10 +81,10 @@ Potential Errors:
 
 <table>
     <tr>
-        <th>/session/:sessionId/element/:id/-CISCO-player-element/volume</th>
+        <th>/session/:sessionId/element/:id/-cisco-player-element/volume</th>
     </tr>
     <tr>
-        <td>GET /session/:sessionId/element/:id/-CISCO-player-element/volume </td>
+        <td>GET /session/:sessionId/element/:id/-cisco-player-element/volume </td>
     </tr>
     <tr>
         <td>
@@ -102,7 +102,7 @@ Potential Errors:
         </td>
     </tr>
     <tr>
-        <td>POST /session/:sessionId/element/:id/-CISCO-player-element/volume </td>
+        <td>POST /session/:sessionId/element/:id/-cisco-player-element/volume </td>
     </tr>
     <tr>
         <td>
@@ -127,7 +127,7 @@ Potential Errors:
         <th>/session/:sessionId/element/:id/-cisco-player-element/seek</th>
     </tr>
     <tr>
-        <td>GET /session/:sessionId/element/:id/-CISCO-player-element/seek </td>
+        <td>GET /session/:sessionId/element/:id/-cisco-player-element/seek </td>
     </tr>
     <tr>
         <td>
@@ -145,7 +145,7 @@ Potential Errors:
         </td>
     </tr>
     <tr>
-        <td>POST /session/:sessionId/element/:id/-CISCO-player-element/seek</td>
+        <td>POST /session/:sessionId/element/:id/-cisco-player-element/seek</td>
     </tr>
     <tr>
         <td>
@@ -170,7 +170,7 @@ Potential Errors:
         <th>/session/:sessionId/element/:id/-cisco-player-element/mute</th>
     </tr>
     <tr>
-        <td>GET /session/:sessionId/element/:id/-CISCO-player-element/mute </td>
+        <td>GET /session/:sessionId/element/:id/-cisco-player-element/mute </td>
     </tr>
     <tr>
         <td>
@@ -188,7 +188,7 @@ Potential Errors:
         </td>
     </tr>
     <tr>
-        <td>POST /session/:sessionId/element/:id/-CISCO-player-element/mute </td>
+        <td>POST /session/:sessionId/element/:id/-cisco-player-element/mute </td>
     </tr>
     <tr>
         <td>
@@ -214,7 +214,7 @@ Potential Errors:
         <th>/session/:sessionId/element/:id/-cisco-player-element/speed</th>
     </tr>
     <tr>
-        <td>GET /session/:sessionId/element/:id/-CISCO-player-element/speed </td>
+        <td>GET /session/:sessionId/element/:id/-cisco-player-element/speed </td>
     </tr>
     <tr>
         <td>
@@ -232,7 +232,7 @@ Potential Errors:
         </td>
     </tr>
     <tr>
-        <td>POST /session/:sessionId/element/:id/-CISCO-player-element/speed </td>
+        <td>POST /session/:sessionId/element/:id/-cisco-player-element/speed </td>
     </tr>
     <tr>
         <td>
