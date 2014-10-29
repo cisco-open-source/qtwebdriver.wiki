@@ -44,4 +44,4 @@ $ cat wd.gypi
 ```
 
 ## Configure
-See src/Test/main.cc for an example to configure/launch WebDriver
+See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure/launch WebDriver
