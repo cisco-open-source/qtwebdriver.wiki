@@ -30,7 +30,7 @@ public class Test {
 ```
 ### On the server side 
 The following commands have been added:  
-<table>
+<table width=100%>
     <tr>
         <th>/session/:sessionId/element/:id/-cisco-player-element/state</th>
     </tr>
