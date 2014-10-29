@@ -80,4 +80,4 @@ Potential Errors:
     </tr>
 </table>
 
-It is also availble through org.openqa.selenium.qtwebkit.QtWebKitDriver.getVisualizerSource().
+It is also availble through `org.openqa.selenium.qtwebkit.QtWebKitDriver.getVisualizerSource()`.
