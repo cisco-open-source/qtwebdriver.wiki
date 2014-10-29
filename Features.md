@@ -1,7 +1,7 @@
 ## Commands
 * Element screenshot
 * Key Input Management
-* Media Control
+* [Media Control](Media-Control)
 * Mobile Devices
 * WebDriverJS
 * [Command White List](https://github.com/cisco-open-source/qtwebdriver/wiki/Command-White-List)
