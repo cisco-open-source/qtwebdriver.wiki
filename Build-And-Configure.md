@@ -1,4 +1,4 @@
-# Build
+## Build
 * Clone https://github.com/cisco-open-source/qtwebdriver.git
 * Required tools: Python 2.7.2+
 
@@ -43,5 +43,5 @@ $ cat wd.gypi
     $ ./build.sh ./out release desktop
 ```
 
-# Configure
+## Configure
 See src/Test/main.cc for an example to configure/launch WebDriver
