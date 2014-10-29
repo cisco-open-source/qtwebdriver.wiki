@@ -23,7 +23,7 @@ webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTrans
 <table>
 <tr><th></th><th>HTML</th><th>Widget</th><th>QML</th></tr>
 <tr><td>Compatible views</td><td>QWebViews	</td><td>QWidgets	</td><td>QDeclarativeViews</td></tr>
-<tr><td>Supported URL scheme</td><td><ul><li>html://</li><li>file://</li><li>etc...</li></ul></td><td>qtwidget://<widget class></td><td>any qml file URL</td></tr>
+<tr><td>Supported URL scheme</td><td><ul><li>html://</li><li>file://</li><li>etc...</li></ul></td><td>qtwidget://&lt;widget class&gt;</td><td>any qml file URL</td></tr>
 <tr><td>UI source</td><td><pre>
 &lt;!DOCTYPE html&gt;
 &lt;html&gt;
