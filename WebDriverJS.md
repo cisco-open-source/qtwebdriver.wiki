@@ -13,7 +13,7 @@ Get the files in the web directory:
 
 ### Demo Application
 Cisco WebDriverJS comes with an demo application (WebDriverJsDemo.html) wich can be used to perform manual testing. 
-
+![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/WDJS.png)
 
 The UI includes the following elements:
 
@@ -36,7 +36,7 @@ Downloads a screenshot of the current WebDriver window
 * Logs
 Downloads the specified WebDriver log ("browser", i.e JS console or "driver") 
 * Find by
-
+![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
 Looks up and element by id, name, tagname or xpath
 If found, extra controls, are displayed to interact with the element
 
