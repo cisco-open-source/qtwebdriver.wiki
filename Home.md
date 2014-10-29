@@ -16,8 +16,8 @@ QtWebDriver enables Selenium clients to control and navigate seamlessly between 
 
 ## Quick Navigation
 
-### Build and Configure
+### [Build and Configure](Build-And-Configure)
 
-### Features
+### [Features](Features)
 
 ### Q&A
