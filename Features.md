@@ -5,7 +5,6 @@
 * [Mobile Devices](Mobile-Device-Commands)
 * WebDriverJS
 * [Command White List](Command-White-List)
-* Sessions
 
 ## Custom Capabilities
 * Logging and Javascript Console
