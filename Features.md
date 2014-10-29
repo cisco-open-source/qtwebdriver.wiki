@@ -4,7 +4,7 @@
 * Media Control
 * Mobile Devices
 * WebDriverJS
-* White List 
+* [Command White List](https://github.com/cisco-open-source/qtwebdriver/wiki/Command-White-List)
 * Sessions
 
 ## Custom Capabilities
