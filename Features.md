@@ -6,7 +6,7 @@
 * [WebDriverJS](WebDriverJS)
 * [Command White List](http://cisco-open-source.github.io/qtwebdriver/page_whitelist.html)
 
-## Custom Capabilities
+## Capabilities
 * [Logging and Javascript console](Logging)
 * Remote Inspection
 
