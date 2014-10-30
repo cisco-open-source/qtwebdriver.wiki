@@ -17,11 +17,11 @@ Cisco WebDriverJS comes with an demo application (WebDriverJsDemo.html) wich can
 
 The UI includes the following elements:
 
-* WebDriver url and port:  
+1. WebDriver url and port:  
 Specifies the IP and port of the WebDriver
-* Web Page:  
+2. Web Page:  
 Specifies the url to open. Can be empty, see GET
-* GET:  
+3. GET:  
 Requests the WebDriver to open the URL specified in the "Web Page" field.   
     * If "WebPage" is blank:  
         * If the WebDriver already has a session open then this session will be reused and the "WebPage" field value updated with the WebDriver's current URL  
@@ -29,27 +29,27 @@ Requests the WebDriver to open the URL specified in the "Web Page" field.
     * Otherwise ("WebPage" field specifies and URL) 
         * If the WebDriver already has a session open then this session will be reused and the URL loaded in the current view (web/widget/quick)  
         * Otherwise a new session will be created and a new web view created with the specified URL content
-* Source:  
+4. Source:  
 See [Remote Vizualizer](#remote-visualizer)
-* Screenshot:  
+5. Screenshot:  
 Downloads a screenshot of the current WebDriver window
-* Logs:  
+6. Logs:  
 Downloads the specified WebDriver log ("browser", i.e JS console or "driver") 
-* Find by:  
+7. Find by:  
 Looks up and element by id, name, tagname or xpath.  
 If found, extra controls are displayed to interact with the element
 ![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
-* A Keyboard
-* List window handles:  
+8. A Keyboard
+9. List window handles:  
 Lists the window handles managed by the current session
-* Choose window:  
+10. Choose window:  
 Switched the current window to the selected handle. The "WebPage" fiels is updated with the window URL
 This is useful when dealing with composite UIs (web in widgets, inner frames, etc...)
-* Set window size:  
+11. Set window size:  
 Resizes the current window
-* Disable click events:  
+12. Disable click events:  
 Click events disabled in Visualizer. See Remote Visualizer
-* Quit:  
+13. Quit:  
 Quits the current session
 
 ### Remote Visualizer
