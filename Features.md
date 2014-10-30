@@ -7,8 +7,8 @@
 * [Command White List](http://cisco-open-source.github.io/qtwebdriver/page_whitelist.html)
 
 ## Capabilities
-* Custom Capabilities
-* Required Capabilities
+* [Custom Capabilities](Custom-Capabilities)
+* [Required Capabilities](Required-Capabilities)
 * [Logging and Javascript console](Logging)
 
 ## Navigation (HTML/Widget/QML)
