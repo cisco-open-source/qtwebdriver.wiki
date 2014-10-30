@@ -9,10 +9,12 @@ This feature enables WebDriver forwarding key events beyond Qt event loop in ord
 Launch WebDriver with the `--vnc-login=login:password@ip:port` command line switch to specify a VNC server or port to redirect /session/:sessionId/key to.
 ``` cpp
 ```
-See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L315) for full code sample.
+See [main.cc (InitVNCClient)](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L315) for full code sample.
 
 ### Linux User Input Forwarding
 Launch WebDriver with the `--uinput` command line switch to redirect `/session/:sessionId/key` to the User Input Device.  
 ``` cpp
 ```
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for full code sample.
+
+Full list of command line switches [here](Command Line Switches)
