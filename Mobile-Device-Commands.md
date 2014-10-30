@@ -6,8 +6,8 @@ Mobile device commands are implemented or emulated for all (QML/HTML/Widget) vie
 * TouchLongClick - emulated: show context menu;
 * TouchDoubleClick - emulated: zoom WebPage;
 * TouchScroll, TouchFlick - emulated: scrolling;
-* Orientation support (since 1.2.0)
-* Multitouch support(since 1.2.0)
+* Orientation support
+* Multitouch support
 
 See the below commands and `org.openqa.selenium.qtwebkit.QtWebKitDriver.getMultiTouch()`
 
