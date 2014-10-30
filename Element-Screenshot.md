@@ -1,11 +1,12 @@
 WebDriver support element screenshot command: as described in http://www.w3.org/TR/webdriver/#element
 
-* Clarifications:  
+##### Clarifications:  
 If the WebDriver cannot capture the entire element bounding rectangle, then it will scroll as much of the element into the current browser viewport as possible and capture the maximum visible area.  
 Then the bounding rectangle of the element will be captured regardless of the element being hidden/obscured etc...  
 If the bounding  rectangle is 0 height or width an error will be returned.  
-Behavior is to capture what is displayed by the browser to the user, not the UI of the element as a standalone web element.
-* Code sample (using QtWebDriver's Selenium [API](https://github.com/cisco-open-source/selenium/blob/master/java/client/src/org/openqa/selenium/qtwebkit/QtWebKitDriver.java)):
+The expected behavior is to capture what is displayed by the browser to the user, not the UI of the element as a standalone web element, i.e: transparency, overlays, etc... will be captured.  
+
+##### Code sample (using QtWebDriver's Selenium [API](https://github.com/cisco-open-source/selenium/blob/master/java/client/src/org/openqa/selenium/qtwebkit/QtWebKitDriver.java)):
 ``` java
 RemoteWebElement elt = (RemoteWebElement) driver.findElement(By.id("foo"));
 elt = (RemoteWebElement) new QtWebkitAugmenter().augment(elt);
