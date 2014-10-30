@@ -3,9 +3,9 @@ See https://code.google.com/p/selenium/wiki/WebDriverJs
 
 ### Modifications to the original Selenium source
 * Removal of the limitations described here https://code.google.com/p/selenium/wiki/WebDriverJs#Caveats  
-It is not necessary to have an existing session in order to use WebDriverJS  
-If a session exists it is reused  
-If no session exists, then a new one is created
+    * It is not necessary to have an existing session in order to use WebDriverJS  
+    * If a session exists it is reused  
+    * If no session exists, then a new one is created
 * Handling of the new Cisco Selenium commands
 
 ### Usage
@@ -22,13 +22,13 @@ Specifies the IP and port of the WebDriver
 * Web Page:  
 Specifies the url to open. Can be empty, see GET
 * GET:  
-Request the WebDriver to open the URL specified in the "Web Page" field.   
-If "WebPage" is blank:  
-  If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated  
-  otherwise a new session will be created and a new web view created with blank content
-Otherwise  
-  If the WebDriver already has a session open then this session will be reused and the "WebPage" value updated
-  otherwise a new session will be created and a new web view created with the specified URL content
+Requests the WebDriver to open the URL specified in the "Web Page" field.   
+    * If "WebPage" is blank:  
+        * If the WebDriver already has a session open then this session will be reused and the "WebPage" field value updated with the WebDriver's current URL  
+        * Otherwise a new session will be created and a new web view created with blank content
+    * Otherwise ("WebPage" field specifies and URL) 
+        * If the WebDriver already has a session open then this session will be reused and the URL loaded in the current view (web/widget/quick)  
+        * Otherwise a new session will be created and a new web view created with the specified URL content
 * Source:  
 See Remote Visualizer
 * Screenshot:  
