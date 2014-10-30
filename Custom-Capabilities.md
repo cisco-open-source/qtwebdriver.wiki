@@ -1,12 +1,14 @@
 QtWebDriver supports the following custom capabilities
 * `browserStartWindow`  
-WD will search all existed views and attach to one with same title. Or if this capablities equals "*" then to first one. See [View Selection](View+Selection).  
+QtWebDriver will search all existing top-level windows and attach to the one with the matching title.  
+If `*` is specified then the first found window will be picked.  
+See [View Selection](View+Selection).  
 * `browserClass`  
-WD will call ViewFactory and create window registered with specified classname.  
+QtWebDriver will create a window matching from the specified classname.  
 * `maximize`  
-WD will be try start window with maximum size
+QtWebDriver will resize the window to its maximum size
 * `reuseUI`  
-If set to true, the starting WebDriver session will terminate any pre-existing session without closing the  opened windows. 
+If `true`, the starting QtWebDriver session will terminate any pre-existing session without closing the  opened windows. 
 e.g:  
 ```java
 DesiredCapabilities cap = new DesiredCapabilities();
@@ -18,6 +20,6 @@ cap.setCapability("browserStartWindow", "*");
 wd = new RemoteWebDriver(new URL("http://localhost:9517"), cap);
 ```
 * `windowsize`  
-WD will be try create window with given size, as a string (e.g. - "600, 600")
+QtWebDriver will resize the window to the specified size, as a string (e.g. - "600, 600")
 * `windowposition`  
-WD will be try start window with desired position, as a string (e.g. - "80, 60")  
+QtWebDriver will position the window to the specified position, as a string (e.g. - "80, 60")  
