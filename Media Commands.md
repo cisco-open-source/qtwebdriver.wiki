@@ -238,7 +238,7 @@ Potential Errors:
 Changes the speed of the player
 URL Parameters:
     :sessionId - ID of the session to route the command to.
-    :id - ID of the element to route the command to.
+    :id - ID of the element to route the command to.  
 JSON Parameters: 
     speed- the new speed of the player as a floating point value*
 Potential Errors: 
