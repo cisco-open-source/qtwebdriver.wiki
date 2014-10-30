@@ -7,8 +7,9 @@ It is not necessary to have an existing session in order to use WebDriverJS
 If a session exists it is reused  
 If no session exists, then a new one is created
 * Handling of the new Cisco Selenium commands
+
 ### Usage
-Get the files in the web directory: 
+Get the files in the [web directory](https://github.com/cisco-open-source/qtwebdriver/tree/WD_1.X_dev/web) 
 
 ### Demo Application
 Cisco WebDriverJS comes with an demo application (WebDriverJsDemo.html) wich can be used to perform manual testing. 
