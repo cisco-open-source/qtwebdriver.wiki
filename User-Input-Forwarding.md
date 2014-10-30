@@ -10,8 +10,7 @@ Launch WebDriver with the `--vnc-login=login:password@ip:port` command line swit
 See [main.cc (InitVNCClient)](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L315) for full code sample.
 
 ### Linux User Input Forwarding
-Launch WebDriver with the `--uinput` command line switch to redirect `/session/:sessionId/key` to the User Input Device.  
-``` cpp
-```
+Launch WebDriver with the `--uinput` command line switch to redirect `/session/:sessionId/key` to the User Input Device.    
+
 See [main.cc (InitUInputClient)](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L341) for full code sample.
 Full list of command line switches [here](Command Line Switches)
