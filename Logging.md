@@ -1,4 +1,4 @@
-QtWebdriver supports the "**browser**" and "**driver**" log types as defined here: https://code.google.com/p/selenium/wiki/JsonWireProtocol#Log_Type
+QtWebdriver supports the `browser` and `driver` log types as defined here: https://code.google.com/p/selenium/wiki/JsonWireProtocol#Log_Type
 * `driver`: captures the WebDriver logs
 * `browser`: captures output of the javascript console  
 For the `browser` log type, the log levels are mapped to Javascript console methods as follows
