@@ -1,6 +1,5 @@
-Since 1.2.2
-
-WebDriverJS are the Javascript bindings to Selenium. See https://code.google.com/p/selenium/wiki/WebDriverJs
+WebDriverJS are the Javascript bindings to Selenium.  
+See https://code.google.com/p/selenium/wiki/WebDriverJs
 
 ### Modifications to the original Selenium source
 * Removal of the limitations described here https://code.google.com/p/selenium/wiki/WebDriverJs#Caveats
