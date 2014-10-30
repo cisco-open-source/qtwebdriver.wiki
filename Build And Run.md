@@ -40,7 +40,7 @@ $ cat wd.gypi
 ```
 * Build:
 ``` shell
-    $ ./build.sh ./out release desktop
+    $ ./build.sh ./out
 ```
 
 ## Run
