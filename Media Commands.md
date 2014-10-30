@@ -1,5 +1,3 @@
-Since 1.1.0  
-
 QtWebDriver support controlling media elements  
 ### On the client side:
 Media elements can be controlled from the client side using the org.openqa.selenium.qtwebkit.Player API  
