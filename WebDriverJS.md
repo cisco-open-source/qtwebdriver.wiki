@@ -36,10 +36,9 @@ Downloads a screenshot of the current WebDriver window
 * Logs:  
 Downloads the specified WebDriver log ("browser", i.e JS console or "driver") 
 * Find by:  
-![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
 Looks up and element by id, name, tagname or xpath.  
 If found, extra controls are displayed to interact with the element
-
+![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
 * A Keyboard
 * List window handles:  
 Lists the window handles managed by the current session
