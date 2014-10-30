@@ -15,7 +15,7 @@ The path of location to serve files from (default: `./web`)
 * `silence`  
 If enabled, QtWebDriver will not log anything to stdout/stderr (default: `false`)
 * `uinput`  
-If set, user input device will be registered in the system
+If set, user input device will be registered in the system. See [User-Input-Forwarding](User-Input-Forwarding).
 * `url-base`  
 The URL path prefix to use for all incoming WebDriver REST requests. A prefix and postfix `/` will be appended automatically if not present
 * `verbose`  
@@ -23,7 +23,7 @@ If enabled, QtWebDriver will log lots of stuff to stdout/stderr (default: `false
 * `version`  
 Print version information to stdout and exit
 * `vnc-login`  
-VNC server IP and port (default: `127.0.0.1:5900`)
+VNC server IP and port (default: `127.0.0.1:5900`). See [User-Input-Forwarding](User-Input-Forwarding)
 * `webserver-cfg`  
 The path to the web server configuration json file, e.g
 ``` json
