@@ -62,7 +62,8 @@ Potential Errors:
 Changes the state of the player
 URL Parameters: 
     :sessionId - ID of the session to route the command to.
-    :id - ID of the element to route the command to.JSON Parameters:
+    :id - ID of the element to route the command to.  
+JSON Parameters:
     :state - the new state of the player..
         * Stopped = 0
         * Playing = 1
@@ -87,14 +88,14 @@ Potential Errors:
     <tr>
         <td>
         <pre>
-Returns the current volume level of the media player
+Returns the current volume level of the media player  
 URL Parameters: 
-    :sessionId - ID of the session to route the command to.
-    :id - ID of the element to route the command to.
+    :sessionId - ID of the session to route the command to.  
+    :id - ID of the element to route the command to.  
 Returns: 
-    String-The player volume as a floating point value between 0 an 1
+    String-The player volume as a floating point value between 0 an 1  
 Potential Errors: 
-    NoSuchWindow - If the currently selected window has been closed.
+    NoSuchWindow - If the currently selected window has been closed.  
     StaleElementReference - If the element referenced by :id is no longer attached to the page's DOM.
         </pre>
         </td>
@@ -108,7 +109,8 @@ Potential Errors:
 Changes the volume of the player
 URL Parameters: 
     :sessionId - ID of the session to route the command to.
-    :id - ID of the element to route the command to.JSON Parameters:
+    :id - ID of the element to route the command to.  
+JSON Parameters:
     :volume - the new volume of the player as a floating point value between 0 an 1
 Potential Errors: 
     NoSuchWindow - If the currently selected window has been closed.
