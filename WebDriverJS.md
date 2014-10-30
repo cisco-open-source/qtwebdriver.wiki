@@ -2,7 +2,7 @@ WebDriverJS are the Javascript bindings to Selenium.
 See https://code.google.com/p/selenium/wiki/WebDriverJs
 
 ### Modifications to the original Selenium source
-* Removal of the limitations described here https://code.google.com/p/selenium/wiki/WebDriverJs#Caveats
+* Removal of the limitations described here https://code.google.com/p/selenium/wiki/WebDriverJs#Caveats  
 It is not necessary to have an existing session in order to use WebDriverJS  
 If a session exists it is reused  
 If no session exists, then a new one is created
@@ -37,7 +37,7 @@ Downloads the specified WebDriver log ("browser", i.e JS console or "driver")
 * Find by:  
 ![WDJS](https://github.com/cisco-open-source/qtwebdriver/wiki/wikiImages/elmt.png)
 Looks up and element by id, name, tagname or xpath.  
-If found, extra controls, are displayed to interact with the element
+If found, extra controls are displayed to interact with the element
 
 * A Keyboard
 * List window handles:  
