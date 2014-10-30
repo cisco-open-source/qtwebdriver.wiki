@@ -1,5 +1,3 @@
-Since 1.2.1
-
 WebDriver support element screenshot command: as described in http://www.w3.org/TR/webdriver/#element
 
 * Clarifications:  
