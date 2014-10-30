@@ -153,7 +153,8 @@ Potential Errors:
 Changes the current position of the player
 URL Parameters: 
     :sessionId - ID of the session to route the command to.
-    :id - ID of the element to route the command to.JSON Parameters:
+    :id - ID of the element to route the command to.  
+JSON Parameters:
     :position- the new position of the player as a floating point value in seconds
 Potential Errors: 
     NoSuchWindow - If the currently selected window has been closed.
