@@ -8,6 +8,7 @@
 
 ## Capabilities
 * Custom Capabilities
+* Required Capabilities
 * [Logging and Javascript console](Logging)
 
 ## Navigation (HTML/Widget/QML)
