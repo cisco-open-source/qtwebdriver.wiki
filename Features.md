@@ -7,8 +7,8 @@
 * [Command White List](http://cisco-open-source.github.io/qtwebdriver/page_whitelist.html)
 
 ## Capabilities
+* Custom Capabilities
 * [Logging and Javascript console](Logging)
-* Remote Inspection
 
 ## Navigation (HTML/Widget/QML)
 * [Hybridity](Hybridity)
