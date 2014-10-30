@@ -30,7 +30,7 @@ Requests the WebDriver to open the URL specified in the "Web Page" field.
         * If the WebDriver already has a session open then this session will be reused and the URL loaded in the current view (web/widget/quick)  
         * Otherwise a new session will be created and a new web view created with the specified URL content
 * Source:  
-See Remote Visualizer
+See [Remote Vizualizer](#remote-visualizer)
 * Screenshot:  
 Downloads a screenshot of the current WebDriver window
 * Logs:  
