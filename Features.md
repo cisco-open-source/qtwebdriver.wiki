@@ -1,6 +1,6 @@
 ## Commands
 * [Element Screenshot](Element-Screenshot)
-* Key Input Management
+* [User Input Forwarding](User-Input-Forwarding)
 * [Media](Media-Commands)
 * [Mobile Devices](Mobile-Device-Commands)
 * [WebDriverJS](WebDriverJS)
