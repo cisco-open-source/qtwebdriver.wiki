@@ -46,5 +46,6 @@ $ cat wd.gypi
 ```
 
 ## Run
-See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
-See [Command Line Switches](Command-Line-Switches) for the supported command line arguments.
+* See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
+* See [Command Line Switches](Command-Line-Switches) for the supported command line arguments.
+* See [Downloads](Downloads) to download the pre-built exes
