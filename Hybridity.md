@@ -12,15 +12,51 @@ When navigating to an URL WebDriver will do the following checks:
 * Otherwise apply the view transition policy to the current view
 * Then create a view of a type that is compatible with the requested content
 
-### View Transition Policy
-When WebDriver detects the requested URL is not compatible with the current view it will apply the defined transition policy before attempting to create a compatible view
+### View Creation Policy
+Views can be created either at session startup or when transitioning between content.  
 
+#### View Creation at session startup
+In order to specify which the classes of Views to create:
+* On client side, use the Selenium browserClass capability to specificy the class:
+```java
+capabilities.setCapability("browserClass", "MyWebView");
+driver = new RemoteWebDriver(ip:port, capabilities);
+etc...
+```
+* On server side, register the class, or one of its subclasse in the ViewFactory.
+```cpp
+//Configure web support
+webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
+//Register custom web view subclass
+webCreator->RegisterViewClass<QWebViewExt>("MyWebView");
+```
+If no exact match is found, the first matching subclass will be used. 
+ 
+### View creation at transition time
+When WebDriver detects the requested (as in `WebDriver.get(URL content)`) content cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
+* apply the configured transition policy  
 e.g: to close all previous views
 
 ``` cpp
 webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTransitionAction_CloseOldView());
 ```
+* attempt to create a view that can manange the requested content:  
+```java
+QtWebDriver wd = new QtWebKitDriver(host, caps);
 
+// This will trigger creation of a QWebView
+wd.get("http://html5test.com/");
+
+```
+// This will trigger creation of a QDeclarativeView
+wd.get("http://qmltest.com/foo.qml");
+
+```
+// This will trigger creation of a MyWidgetClass
+wd.get("qtwidget://MyWidgetClass");
+//etc...
+
+```
 ### Native UIs
 <table>
 <tr><th></th><th>HTML</th><th>Widget</th><th>QML</th></tr>
