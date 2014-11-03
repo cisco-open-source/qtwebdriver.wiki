@@ -30,7 +30,7 @@ webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
 //Register custom web view subclass
 webCreator->RegisterViewClass<QWebViewExt>("MyWebView");
 ```
-When creatinf a session with such capabilities QtWebDriver will try to create an instance of `MyWebView` or one of its subclasses.
+When creating a session with such capabilities QtWebDriver will try to create an instance of `MyWebView` or one of its subclasses.
 
 #### View creation at Transition Time
 When QtWebDriver detects the requested content (as in `WebDriver.get(URL content)`) cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
