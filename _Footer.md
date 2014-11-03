@@ -1,1 +1,1 @@
-[Home](Home) | [Build And Run](Build-And-Run) | [Download](Downloads) | [Features](Features) | Copyright © 1992-2014 Cisco and/or its affiliates
+[Home](Home) | [Build And Run](Build-And-Run) | [Download](https://github.com/cisco-open-source/qtwebdriver/releases/) | [Features](Features) | Copyright © 1992-2014 Cisco and/or its affiliates
