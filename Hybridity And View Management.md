@@ -4,43 +4,43 @@ QtWebDriver can drive UIs based on:
 * QWidgets views.  
 * QDeclarativeViews.  
 * QGraphicsWebViews. 
-* hybrids of the these 
+* Hybrids of the these. (QWeb/DeclarativeViews embedded in QWidgets, etc...) 
 
 ### Navigation Principles & View Transitions
 When navigating to an URL WebDriver will do the following checks:
-* If the current view is compatible with the requested content then use it
-* Otherwise apply the view transition policy to the current view
-* Then create a view of a type that is compatible with the requested content
+* If the current view is compatible with the requested content then use it.
+* Otherwise apply the view transition policy to the current view.
+* Then create a view of a type that is compatible with the requested content.
 
 ### View Creation Policy
 Views can be created either at session startup or when transitioning between content.  
 
 #### View Creation at session startup
-In order to specify which the classes of Views to create:
-* On client side, use the Selenium browserClass capability to specificy the class:
+The class of the View to create at session startup can be specified:
+* On client side, use the Selenium `browserClass` capability to specificy the class:
 ```java
 capabilities.setCapability("browserClass", "MyWebView");
 driver = new RemoteWebDriver(ip:port, capabilities);
 etc...
 ```
-* On server side, register the class, or one of its subclasse in the ViewFactory.
+* On server side, register the class, or one of its subclasses in the ViewFactory.
 ```cpp
 //Configure web support
 webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
 //Register custom web view subclass
 webCreator->RegisterViewClass<QWebViewExt>("MyWebView");
 ```
-If no exact match is found, the first matching subclass will be used. 
- 
+When creatinf a session with such capabilities QtWebDriver will try to create an instance of `MyWebView` or one of its subclasses.
+
 #### View creation at Transition Time
-When WebDriver detects the requested (as in `WebDriver.get(URL content)`) content cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
+When QtWebDriver detects the requested (as in `WebDriver.get(URL content)`) content cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
 * apply the configured transition policy  
 e.g: to close all previous views
 
 ``` cpp
 webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTransitionAction_CloseOldView());
 ```
-* attempt to create a view that can manange the requested content:  
+* attempt to create a view that can manage the requested content:  
 ```java
 QtWebDriver wd = new QtWebKitDriver(host, caps);
 
