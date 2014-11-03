@@ -13,4 +13,5 @@
 
 ## Navigation (HTML/Widget/QML)
 * [Hybridity](Hybridity)
+* [View Creation](View-Creation)
 * [View Selection](View-Selection)
