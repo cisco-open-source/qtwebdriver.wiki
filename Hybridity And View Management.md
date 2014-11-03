@@ -33,7 +33,7 @@ webCreator->RegisterViewClass<QWebViewExt>("MyWebView");
 When creatinf a session with such capabilities QtWebDriver will try to create an instance of `MyWebView` or one of its subclasses.
 
 #### View creation at Transition Time
-When QtWebDriver detects the requested (as in `WebDriver.get(URL content)`) content cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
+When QtWebDriver detects the requested content (as in `WebDriver.get(URL content)`) cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
 * apply the configured transition policy  
 e.g: to close all previous views
 
