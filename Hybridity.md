@@ -32,7 +32,7 @@ webCreator->RegisterViewClass<QWebViewExt>("MyWebView");
 ```
 If no exact match is found, the first matching subclass will be used. 
  
-### View creation at transition time
+#### View creation at Transition Time
 When WebDriver detects the requested (as in `WebDriver.get(URL content)`) content cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
 * apply the configured transition policy  
 e.g: to close all previous views
@@ -46,12 +46,10 @@ QtWebDriver wd = new QtWebKitDriver(host, caps);
 
 // This will trigger creation of a QWebView
 wd.get("http://html5test.com/");
-
-```
+...
 // This will trigger creation of a QDeclarativeView
 wd.get("http://qmltest.com/foo.qml");
-
-```
+...
 // This will trigger creation of a MyWidgetClass
 wd.get("qtwidget://MyWidgetClass");
 //etc...
