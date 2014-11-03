@@ -1,4 +1,3 @@
-(Also see http://cisco-open-source.github.io/qtwebdriver/page_views.html)  
 QtWebDriver can drive UIs based on:  
 * QWebViews.  
 * QWidgets views.  
@@ -38,7 +37,6 @@ When QtWebDriver detects the requested content (as in `WebDriver.get(URL content
 * apply the configured transition policy  
 e.g: to close all previous views, in [main.cc snippet](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L138)
 
-
 ``` cpp
 webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTransitionAction_CloseOldView());
 ```
@@ -57,6 +55,7 @@ wd.get("qtwidget://MyWidgetClass");
 //etc...
 ```
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver.  
+See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/page_views.html)  
 
 ### Native UIs
 <table>
