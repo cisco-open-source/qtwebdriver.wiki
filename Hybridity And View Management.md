@@ -24,7 +24,7 @@ driver = new RemoteWebDriver(ip:port, capabilities);
 etc...
 ```
 * On server side, register the class to create, or one of its subclasses must have been registered to WebDriver.  
-e.g: [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L168)
+e.g: [main.cc snippet](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L168)
 ```cpp
 //Configure web support
 webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
@@ -36,7 +36,8 @@ When creating a session with such capabilities QtWebDriver will try to create an
 #### View creation at Transition Time
 When QtWebDriver detects the requested content (as in `WebDriver.get(URL content)`) cannot be displayed by the current view (as in `WebDriver.getWindowHandle()`), then it will:
 * apply the configured transition policy  
-e.g: to close all previous views
+e.g: to close all previous views, in [main.cc snippet](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L138)
+
 
 ``` cpp
 webdriver::ViewTransitionManager::SetURLTransitionAction(new webdriver::URLTransitionAction_CloseOldView());
