@@ -53,8 +53,9 @@ wd.get("http://qmltest.com/foo.qml");
 // This will trigger creation of a MyWidgetClass
 wd.get("qtwidget://MyWidgetClass");
 //etc...
-
 ```
+See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver.  
+
 ### Native UIs
 <table>
 <tr><th></th><th>HTML</th><th>Widget</th><th>QML</th></tr>
