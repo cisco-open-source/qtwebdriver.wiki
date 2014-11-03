@@ -12,5 +12,5 @@
 * [Logging and Javascript console](Logging)
 
 ## Navigation (HTML/Widget/QML)
-* [Hybridity](Hybridity)
+* [Hybridity](Hybridity-And-View-Management)
 * [View Selection](View-Selection)
