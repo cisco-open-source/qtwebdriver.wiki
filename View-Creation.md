@@ -1,4 +1,4 @@
-QtWebDriver drives Qt UIs and can navigate creates of different view types, depending on the content to navigate:
+QtWebDriver creates different view types, depending on the content to navigate to:
 * QWebView for HTML content
 * QWidget views for widget content
 * QDeclerative views for QML content 
