@@ -17,13 +17,14 @@ Views can be created either at session startup or when transitioning between con
 
 #### View Creation at session startup
 The class of the View to create at session startup can be specified:
-* On client side, use the Selenium `browserClass` capability to specificy the class:
+* On client side, use the Selenium `browserClass` capability to specificy the class to create:
 ```java
 capabilities.setCapability("browserClass", "MyWebView");
 driver = new RemoteWebDriver(ip:port, capabilities);
 etc...
 ```
-* On server side, register the class, or one of its subclasses in the ViewFactory.
+* On server side, register the class to create, or one of its subclasses must have been registered to WebDriver.  
+e.g: [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L168)
 ```cpp
 //Configure web support
 webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
