@@ -4,7 +4,7 @@
 * [Media](Media-Commands)
 * [Mobile Devices](Mobile-Device-Commands)
 * [WebDriverJS](WebDriverJS)
-* [Command White List](http://cisco-open-source.github.io/qtwebdriver/page_whitelist.html)
+* [Command White List](Command-White-List)
 
 ## Capabilities
 * [Custom Capabilities](Custom-Capabilities)
