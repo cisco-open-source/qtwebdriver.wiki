@@ -25,8 +25,9 @@ Example whitelist XML:
 ```
 In this example:    
 * if nothing specified all command are allowed for requests originating from that IP (172.32.191.8)
-* if "allow" is specified only the specified commands are allowed
-* if "deny" is specified this command will be disallowed, all other allowed;
-* in case "allow" and "deny" are specified for one IP, only "deny" will be effective, all other will be allowed;
-for all other IP all commands will be disallowed
-Examples comply with this shema: [whitelist.xsd](http://cisco-open-source.github.io/qtwebdriver/whitelist.xsd)
+* if `allow` is specified only the specified commands are allowed
+* if `deny` is specified this command will be disallowed, all other allowed;
+* in case `allow` and `deny` are specified for one IP, only `deny` will be effective, all other will be allowed;
+* for all other IP all commands will be disallowed
+
+Whitelist configuration files comply with this shema: [whitelist.xsd](http://cisco-open-source.github.io/qtwebdriver/whitelist.xsd)
