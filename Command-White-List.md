@@ -1,4 +1,4 @@
-The Whitelist feature permits restricting the set of WebDriver available commands available to certain certain IPs.
+The Whitelist feature permits restricting the set of WebDriver commands available to certain certain IPs.
 The Whitelist can be specified when launching the WebDriver via command line argument:    
 `--whitelist=/path/to/wihtelist.xml`
 
