@@ -31,6 +31,13 @@ logs.enable(LogType.PERFORMANCE, level);
 capability.setCapability(CapabilityType.LOGGING_PREFS, logs);
 driver = new RemoteWebDriver(new URL(hubURL), capability);
 ```
+You can get performance log entries as below. See the [WebDriver logging documentation](http://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/logging/Logs.html) for more information.
+```
+for (LogEntry entry : driver.manage().logs().get(LogType.PERFORMANCE)) {
+    System.out.println(entry.toString());
+}
+```
+
 **Python**
 ```python
 CAPS = {
