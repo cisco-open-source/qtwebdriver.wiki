@@ -5,7 +5,7 @@ If `*` is specified then the first found window will be picked.
 See [View Selection](View+Selection).  
 * `browserClass`  
 QtWebDriver will create a window from the specified classname.
-* `loggingPrefs`
+* `loggingPrefs`  
 See [LoggingPreferences JSON object](https://code.google.com/p/selenium/wiki/DesiredCapabilities#JSON_object)
 * `maximize`  
 QtWebDriver will resize the window to its maximum size
