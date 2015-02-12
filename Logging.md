@@ -1,5 +1,6 @@
 QtWebdriver supports the `browser` and `driver` log types as defined here: https://code.google.com/p/selenium/wiki/JsonWireProtocol#Log_Type.
 * `driver`: captures the WebDriver logs.
+* `performance`: capture the Performance logs. Disabled by default.
 * `browser`: captures output of the javascript console.  
 For the `browser` log type, the log levels are mapped to Javascript console methods as follows:
 <table>
@@ -21,13 +22,12 @@ Logs can be activated like this:
 
 **Java**
 ``` Java
-DesiredCapabilities capability = DesiredCapabilities.chrome();
+DesiredCapabilities capability = DesiredCapabilities.qtwebkit();
 LoggingPreferences logs = new LoggingPreferences();
 Level level = Level.ALL;
 logs.enable(LogType.DRIVER, level);
 logs.enable(LogType.BROWSER, level);
-logs.enable(LogType.CLIENT, level);
-logs.enable(LogType.SERVER, level);
+logs.enable(LogType.PERFORMANCE, level);
 capability.setCapability(CapabilityType.LOGGING_PREFS, logs);
 driver = new RemoteWebDriver(new URL(hubURL), capability);
 ```
@@ -39,8 +39,7 @@ CAPS = {
         "platform": "ANY",
         "javascriptEnabled": True,
         "loggingPref": {
-            "client":"ALL",
-            "driver":"OFF",
+            "driver":"ALL",
             /* etc...*/
             }
         }
