@@ -6,7 +6,7 @@ See [View Selection](View+Selection).
 * `browserClass`  
 QtWebDriver will create a window from the specified classname.
 * `loggingPrefs`  
-See [LoggingPreferences JSON object](https://code.google.com/p/selenium/wiki/DesiredCapabilities#JSON_object)
+See [LoggingPreferences JSON object](https://code.google.com/p/selenium/wiki/DesiredCapabilities#JSON_object) for general usage, [Logging](Logging) for more details.
 * `maximize`  
 QtWebDriver will resize the window to its maximum size
 * `reuseUI`  
