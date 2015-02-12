@@ -55,7 +55,7 @@ wd.get("qtwidget://MyWidgetClass");
 //etc...
 ```
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver.  
-See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/page_views.html)  
+See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/html/page_views.html)  
 
 ### Native UIs
 <table>
