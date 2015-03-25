@@ -46,6 +46,16 @@ $ cat wd.gypi
 ```
 
 ## Run
+### To run the prebuilt bianries
+##### On Windows
+``` shell
+# Set Qt environment
+D:\test> D:\Qt\5.2.1\msvc2010_opengl\bin\qtenv2.bat vsvars
+# Run WebDriver
+D:\test> WebDriver.exe
+```
+### To build and run your own binary
 * See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
 * See [Command Line Switches](Command-Line-Switches) for the supported command line arguments.
 * See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
+
