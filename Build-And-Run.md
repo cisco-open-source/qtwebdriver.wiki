@@ -54,6 +54,13 @@ D:\test> D:\Qt\5.2.1\msvc2010_opengl\bin\qtenv2.bat vsvars
 # Run WebDriver
 D:\test> WebDriver.exe
 ```
+##### On Linux
+``` shell
+# install Qt5.2.0 or 5.2.1
+$ cd WebDriver-linux64-Qt5.2.0-cisco-cmt-1.3.0/bin/
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/hekra/Qt/5.2.0/gcc_64/lib
+$ ./WebDriver
+```
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
 * See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
