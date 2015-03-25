@@ -46,7 +46,7 @@ $ cat wd.gypi
 ```
 
 ## Run
-### To run the prebuilt bianries
+### To run the prebuilt binaries
 ##### On Windows
 ``` shell
 # Set Qt environment
