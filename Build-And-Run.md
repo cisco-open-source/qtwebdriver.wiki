@@ -51,14 +51,17 @@ $ cat wd.gypi
 ``` shell
 # Set Qt environment
 D:\test> D:\Qt\5.2.1\msvc2010_opengl\bin\qtenv2.bat vsvars
+
 # Run WebDriver
 D:\test> WebDriver.exe
 ```
 ##### On Linux
 ``` shell
-# install Qt5.2.0 or 5.2.1
+# Set Qt environment
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/user/Qt/5.2.0/gcc_64/lib
+
+# Run WebDriver
 $ cd WebDriver-linux64-Qt5.2.0-cisco-cmt-1.3.0/bin/
-$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/hekra/Qt/5.2.0/gcc_64/lib
 $ ./WebDriver
 ```
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
