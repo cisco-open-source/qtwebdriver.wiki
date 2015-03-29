@@ -34,9 +34,9 @@ $ cat wd.gypi
     'WD_CONFIG_QUICK': '1', #1 to support QML
     'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Otherwise CISCO_MONGOOSE paths below will be needed
     'WD_CONFIG_PLAYER': '0', #Set to 1 if qtmultimedia should be built. In case of Hawaii Cisco profile, set to 0
-    'QT_INC_PATH': '<\!(/bin/echo \-n $QT_DIR/include)',
-    'QT_BIN_PATH': '<\!(/bin/echo \-n $QT_DIR/bin)',
-    'QT_LIB_PATH': '<\!(/bin/echo \-n $QT_DIR/lib)'
+    'QT_INC_PATH': '/home/user/Qt/5.2.0/gcc_64/include',
+    'QT_BIN_PATH': '/home/user/Qt/5.2.0/gcc_64/bin',
+    'QT_LIB_PATH': '/home/user/Qt/5.2.0/gcc_64/lib'
  },
 }
 ```
