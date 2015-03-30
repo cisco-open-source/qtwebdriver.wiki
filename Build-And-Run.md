@@ -44,6 +44,7 @@ $ cat wd.gypi
 ``` shell
     $ ./build.sh ./out
 ```
+* Note, on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
 
 ## Run
 ### To run the prebuilt binaries
