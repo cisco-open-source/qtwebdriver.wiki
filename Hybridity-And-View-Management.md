@@ -23,7 +23,7 @@ driver = new RemoteWebDriver(ip:port, capabilities);
 etc...
 ```
 * On server side, register the class to create, or one of its subclasses must have been registered to WebDriver.  
-e.g: [main.cc snippet](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L168)
+e.g: [main.cc snippet](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc#L175)
 ```cpp
 //Configure web support
 webdriver::ViewCreator* webCreator = new webdriver::QWebViewCreator();
