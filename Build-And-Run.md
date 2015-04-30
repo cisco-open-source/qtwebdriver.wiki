@@ -44,8 +44,14 @@ $ cat wd.gypi
 ``` shell
     $ ./build.sh ./out
 ```
-* Note, on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
-
+* Note 1: on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
+* Note 2: 
+QtWebDriver has no official support for Qt5.3+ yet. 
+Build on 5.3 was succeded with update of icu lib
+``` shell
+    $ sudo apt-get install libicu52
+    $ ./build.sh ./out
+```
 ## Run
 ### To run the prebuilt binaries
 ##### On Windows
