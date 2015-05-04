@@ -1,5 +1,5 @@
 WebDriverJS are the Javascript bindings to Selenium.  
-The original source is here: https://code.google.com/p/selenium/wiki/WebDriverJs
+The original source is here: https://code.google.com/p/selenium/wiki/WebDriverJs and was modified as below:
 
 ### Modifications to the original Selenium source
 * Removal of the limitations described here https://code.google.com/p/selenium/wiki/WebDriverJs#Caveats  
