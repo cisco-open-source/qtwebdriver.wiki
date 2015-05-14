@@ -51,6 +51,8 @@ Resizes the current window
 Click events disabled in Visualizer. See Remote Visualizer
 13. Quit:  
 Quits the current session
+14. Source
+Prints the page source the the text area
 
 ### Remote Visualizer
 Clicking on the "Source" button above  will popup a window that mirrors the current window
