@@ -1,1 +1,0 @@
-QtWebDriver QML specific adaptations are:
