@@ -116,6 +116,13 @@ See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/html/page_views.htm
 </ul>
 *: Since "id" attribute is not programatically accessible, to enable lookup by id, define "objectName" in QML.
 </td></tr>
+<tr><td>Javascript Injection</td>
+<td>Y, as specified by W3C spec
+</td>
+<td>N/A
+</td>
+<td>Partial, as permitted in QML
+</td></tr>
 </table>
 	
 ### Hybrid UIs
