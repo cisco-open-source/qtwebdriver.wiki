@@ -1,6 +1,7 @@
 * **Javascript expressions can locate QML elements by objectName:** https://github.com/cisco-open-source/qtwebdriver/issues/6
 
-    Use `ObjectNameUtils.findChild()` in Javascript expression to access qml elements by objectName.
+    Use `ObjectNameUtils.findChild()` in Javascript expressions to access qml elements by objectName.
+
     e.g: With this qml
     ```
     Rectangle {
