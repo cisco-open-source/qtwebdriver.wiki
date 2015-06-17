@@ -20,7 +20,8 @@
 	* `/session/:sessionId/keys`
 	* `/session/:sessionId/element/:id/value`
         For all key values not part of the predefined WebDriver keys: https://code.google.com/p/selenium/wiki/JsonWireProtocol#/session/:sessionId/element/:id/value, the corresponding Qt::Key will be generated as follows:
-        ``` cpp
+
+        ``` c++
         Qt::Key qt_key_code  = 0x01000000 + (key - 0xE000U):
         ```
         eg: to generate `0x1000086` send `\uE086` via Selenium
