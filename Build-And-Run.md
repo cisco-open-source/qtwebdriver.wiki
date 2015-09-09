@@ -53,6 +53,8 @@ Build on 5.3 was succeded with update of icu lib
     $ sudo apt-get install libicu52
     $ ./build.sh ./out
 ```
+Build on 5.4 is successful with icu53, etc...
+
 ## Run
 ### To run the prebuilt binaries
 ##### On Windows
