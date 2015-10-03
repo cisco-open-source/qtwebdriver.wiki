@@ -2,7 +2,7 @@
 * Clone https://github.com/cisco-open-source/qtwebdriver.git
 * Required tools: 
     * Python 2.7.2+
-    * Qt 4.8.2+
+    * Qt 4.8.2+ or Qt 5.x
 
 Example build in Ubuntu
 * Uninstall gyp provided by Ubuntu:  
