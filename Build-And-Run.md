@@ -23,8 +23,18 @@ Example build in Ubuntu
     $ sudo apt-get install g++
 ```
 
+* Clone qtwebdriver
+``` shell
+$ git clone https://github.com/cisco-open-source/qtwebdriver
+$ cd qtwebdriver
+``` 
+
 * Create a configuration file wd.gypi, e.g:
 ``` shell
+# copy wd_common.gypi then edit it and adjust paths 
+$ cp wd_common.gypi wd.gypi
+$ vi
+# ...edit, e.g: 
 $ cat wd.gypi
 {
 'variables': {
