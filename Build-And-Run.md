@@ -40,9 +40,9 @@ $ cat wd.gypi
 * Build:
 ``` shell
 $ ./build.sh ./out
+
 # The binaries are here:
 $ ls -l  out/bin/desktop/release/WebDriver
--rwxrwxr-x 1 adminuser adminuser 2858132 Oct  3 20:01 out/bin/desktop/release/WebDriver
 ```
 * Note 1: on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
 * Note 2: 
