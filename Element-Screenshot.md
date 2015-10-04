@@ -1,4 +1,4 @@
-WebDriver support element screenshot command: as described in http://www.w3.org/TR/webdriver/#element
+WebDriver support element screenshot command as described in http://www.w3.org/TR/webdriver/#take-element-screenshot
 
 ##### Clarifications:  
 If the WebDriver cannot capture the entire element bounding rectangle, then it will scroll as much of the element into the current browser viewport as possible and capture the maximum visible area.  
