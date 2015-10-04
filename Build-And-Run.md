@@ -1,29 +1,15 @@
 ## Build
-* Clone https://github.com/cisco-open-source/qtwebdriver.git
 * Required tools: 
     * Python 2.7.2+
     * Qt 4.8.2+ or Qt 5.x
 
-Example build in Ubuntu
-* Uninstall gyp provided by Ubuntu:  
-``` shell
-    $ sudo apt-get remove gyp
-```
-* Clone gyp and install it:  
-``` shell
-    $ git clone https://chromium.googlesource.com/external/gyp.git
-    $ sudo apt-get install python-pip
-    $ sudo pip install setuptools
-    $ cd ./gyp
-    $ sudo python setup.py install
-```
-    
+Example build in Ubuntu 14.04: 
 * Install dependencies:  
 ``` shell
     $ sudo apt-get install g++
 ```
 
-* Clone qtwebdriver
+* Clone QtWebdriver
 ``` shell
 $ git clone https://github.com/cisco-open-source/qtwebdriver
 $ cd qtwebdriver
@@ -53,7 +39,10 @@ $ cat wd.gypi
 ```
 * Build:
 ``` shell
-    $ ./build.sh ./out
+$ ./build.sh ./out
+# The binaries are here:
+$ ls -l  out/bin/desktop/release/WebDriver
+-rwxrwxr-x 1 adminuser adminuser 2858132 Oct  3 20:01 out/bin/desktop/release/WebDriver
 ```
 * Note 1: on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
 * Note 2: 
