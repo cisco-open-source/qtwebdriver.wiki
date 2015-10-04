@@ -42,7 +42,11 @@ $ cat wd.gypi
 $ ./build.sh ./out
 
 # The binaries are here:
+# The WebDriver binary can automate QtWebkit, Qwidget, QML applications
 $ ls -l  out/bin/desktop/release/WebDriver
+
+# The WebDriver_noWebkit is the same, except without QtWebkit support.
+$ ls -l  out/bin/desktop/release/WebDriver_noWebkit
 ```
 * Note 1: on Windows, `build.bat` will create a msvc project `Webdriver.sln` that should then be built in msvc
 * Note 2: 
