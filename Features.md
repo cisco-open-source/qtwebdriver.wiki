@@ -5,7 +5,7 @@
 * [Mobile Devices](Mobile-Device-Commands)
 * [WebDriverJS](WebDriverJS)
 * [Command White List](Command-White-List)
-
+* [QML-Specifics](QML-Specifics)
 
 ## Capabilities
 * [Custom Capabilities](Custom-Capabilities)
