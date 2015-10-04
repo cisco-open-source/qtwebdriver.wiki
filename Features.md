@@ -6,6 +6,7 @@
 * [WebDriverJS](WebDriverJS)
 * [Command White List](Command-White-List)
 
+
 ## Capabilities
 * [Custom Capabilities](Custom-Capabilities)
 * [Required Capabilities](Required-Capabilities)
