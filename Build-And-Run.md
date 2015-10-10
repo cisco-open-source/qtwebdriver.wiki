@@ -76,6 +76,10 @@ $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/user/Qt/5.2.0/gcc_64/lib
 $ cd WebDriver-linux64-Qt5.2.0-cisco-cmt-1.3.0/bin/
 $ ./WebDriver
 ```
+By default QtWebdriver starts on port `9517`. To change this or use more options see [Command Line Switches](Command-Line-Switches).
+
+Once QtWebdriver is started, use a Selenium client to connect to it and automate Qt applications.
+
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
 * See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
