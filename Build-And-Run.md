@@ -82,5 +82,5 @@ Once QtWebdriver is started, use a Selenium client to connect to it and automate
 
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
-* See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver  
+* See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver from code.
 * See [Command Line Switches](Command-Line-Switches) for the supported command line arguments.
