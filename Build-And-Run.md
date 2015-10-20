@@ -28,7 +28,7 @@ $ cat wd.gypi
     'WD_CONFIG_QWIDGET_BASE': '1', # 1 to support widget or hybrid web
     'WD_CONFIG_WEBKIT': '1', #1 to support Web views
     'WD_CONFIG_QUICK': '1', #1 to support QML
-    'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Otherwise CISCO_MONGOOSE paths below will be needed
+    'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Leave as is.
     'WD_CONFIG_PLAYER': '0', #Set to 1 if qtmultimedia should be built. In case of Hawaii Cisco profile, set to 0
     'WD_CONFIG_ONE_KEYRELEASE': '0', # Set to 0 (default). On long key press WD will send as many key release as key press. If set to 1 only the final key release is sent
     'QT_INC_PATH': '/home/user/Qt/5.2.0/gcc_64/include',
