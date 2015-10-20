@@ -29,7 +29,7 @@ $ cat wd.gypi
     'WD_CONFIG_WEBKIT': '1', #1 to support Web views
     'WD_CONFIG_QUICK': '1', #1 to support QML
     'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Leave as is.
-    'WD_CONFIG_PLAYER': '0', #For Qt5 only. If the Qt build includes QtMultimedia, then setting this field will enable to driving QMediaPlayer
+    'WD_CONFIG_PLAYER': '0', #For Qt5 only. If the Qt build includes QtMultimedia, then setting this field to 1 will enable to driving QMediaPlayer
     'WD_CONFIG_ONE_KEYRELEASE': '0', # Set to 0 (default). On long key press WD will send as many key release as key press. If set to 1 only the final key release is sent
     'QT_INC_PATH': '/home/user/Qt/5.2.0/gcc_64/include',
     'QT_BIN_PATH': '/home/user/Qt/5.2.0/gcc_64/bin',
