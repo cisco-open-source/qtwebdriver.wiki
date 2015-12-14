@@ -6,7 +6,7 @@
 Example build in Ubuntu 14.04: 
 * Install dependencies:  
 ``` shell
-    $ sudo apt-get install g++
+    $ sudo apt-get install g++ gyp
 ```
 
 * Clone QtWebdriver
