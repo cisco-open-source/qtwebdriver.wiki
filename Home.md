@@ -22,6 +22,8 @@ QtWebDriver enables Selenium clients to control and navigate seamlessly between 
 
 ### [Releases & Downloads](https://github.com/cisco-open-source/qtwebdriver/releases/)
 
+### Mailing list: qtwebdriver-users@external.cisco.com
+
 ### Q&A
 
 ### Misc
