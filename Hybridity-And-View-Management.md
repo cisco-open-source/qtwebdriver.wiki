@@ -153,6 +153,7 @@ Handles to the windows roots will be returned by `org.openqa.selenium.WebDriver.
 In this case it will return:
 * 1 handle for the main window
 * 1 handle for the web view
+
 Each window can be navigated to with `WebDriver.switchTo().window(handle)`, then WebDriver will work relatively to the focused window.  
 e.g:
 ``` java
