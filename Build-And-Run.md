@@ -82,5 +82,27 @@ Once QtWebdriver is started, use a Selenium client to connect to it and automate
 
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
-* See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) for an example to configure QtWebDriver from code.
-* See [Command Line Switches](Command-Line-Switches) for the supported command line arguments.
+In order to use QtWebDriver with your existing application:
+* Make sure the QtWebDriver libraries and headers are available in your build environment
+* configure and start QtWebDriver in the same process as the `QApplication`. 
+* For example see [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
+```
+int main(int argc, char *argv[])
+{
+    base::AtExitManager exit;
+    QApplication app(argc, argv);
+    app.setQuitOnLastWindowClosed(false);
+    ....
+    /* Start webdriver */
+    int startError = wd_setup(argc, argv);
+    if (startError){
+        std::cout << "Error while starting server, errorCode " << startError << std::endl;
+        return startError;
+    }
+    setQtSettings();
+    return app.exec();
+}
+```
+* Rebuild your application
+* Then use Selenium or [WebDriverJS](WebDriverJS) to test your application
+* See [Command Line Switches](Command-Line-Switches) for the command line arguments supported by QtWebDriver.
