@@ -84,7 +84,9 @@ See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to do
 ### To build and run your own binary
 In order to use QtWebDriver with your existing application:
 * Make sure the QtWebDriver libraries and headers are available in your build environment
-* configure and start QtWebDriver in the same process as the `QApplication`. 
+ * headers: https://github.com/cisco-open-source/qtwebdriver/tree/WD_1.X_dev/inc
+ * libraries: build QtWebDriver from source or use the prebuilt libs from [Releases](https://github.com/cisco-open-source/qtwebdriver/releases)
+* Modify you application's `main` to configure and start QtWebDriver in the same process as the `QApplication`. 
 * For example see [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
 ```
 int main(int argc, char *argv[])
