@@ -87,7 +87,8 @@ In order to use QtWebDriver with your existing application:
  * headers: https://github.com/cisco-open-source/qtwebdriver/tree/WD_1.X_dev/inc
  * libraries: build QtWebDriver from source or use the prebuilt libs from [Releases](https://github.com/cisco-open-source/qtwebdriver/releases)
 * Modify you application's `main` to configure and start QtWebDriver in the same process as the `QApplication`. 
-* For example see [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
+* For example see:
+ * [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc): a basic example of an application using QtWebDriver
 ```
 int main(int argc, char *argv[])
 {
