@@ -106,5 +106,6 @@ int main(int argc, char *argv[])
 }
 ```
 * Rebuild your application
+* Run you  application as usual. QtWebDriver will be started as well and listening on port `9517` by default
 * Then use Selenium or [WebDriverJS](WebDriverJS) to test your application
 * See [Command Line Switches](Command-Line-Switches) for the command line arguments supported by QtWebDriver.
