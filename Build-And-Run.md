@@ -97,6 +97,7 @@ int main(int argc, char *argv[])
     app.setQuitOnLastWindowClosed(false);
     ....
     /* Start webdriver */
+    /* "wd_setup" is defined in Setup.cc, it configures the QtWebDriver */
     int startError = wd_setup(argc, argv);
     if (startError){
         std::cout << "Error while starting server, errorCode " << startError << std::endl;
