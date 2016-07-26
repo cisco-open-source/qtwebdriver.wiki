@@ -37,6 +37,8 @@ $ cat wd.gypi
  },
 }
 ```
+Sample configuration files here, for [Qt5](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/qt5_sample_config.gypi) and [Qt4](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/qt4_sample_config.gypi)
+
 * Build:
 ``` shell
 $ ./build.sh ./out
