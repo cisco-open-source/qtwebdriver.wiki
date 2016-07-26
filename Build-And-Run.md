@@ -61,10 +61,12 @@ Build on 5.3 was succeded with update of icu lib
 ### To run the prebuilt binaries
 ##### On Windows
 ``` shell
-# Set Qt environment
+# Set Qt environment, for Qt5
 D:\test> D:\Qt\5.2.1\msvc2010_opengl\bin\qtenv2.bat vsvars
+# Or for Qt4
+D:\Qt\4.8.6\bin\qtvars.bat vsvars
 
-# Run WebDriver
+# Then run WebDriver
 D:\test> WebDriver.exe
 ```
 ##### On Linux
