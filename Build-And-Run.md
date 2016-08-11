@@ -95,15 +95,24 @@ In order to use QtWebDriver with your existing application:
 * For example see:
  * [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc): a basic example of an application using QtWebDriver
 ```
+/**
+ * This can be used as a template to insert QtWebDriver in an application code
+ * QtWebdriver shoud be started in the same process as the QApplication
+ */
+#include "Headers.h"
+
 int main(int argc, char *argv[])
 {
-    base::AtExitManager exit;
     QApplication app(argc, argv);
-    app.setQuitOnLastWindowClosed(false);
-    ....
-    /* Start webdriver */
-    /* "wd_setup" is defined in Setup.cc, it configures the QtWebDriver */
+    /* 
+      Here goes more of the application specific code ...
+    */
+   
+    /* Then setup and start webdriver */
+    /* See [Setup.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Setup.cc), as an example how to configure the QtWebDriver */
+
     int startError = wd_setup(argc, argv);
+
     if (startError){
         std::cout << "Error while starting server, errorCode " << startError << std::endl;
         return startError;
