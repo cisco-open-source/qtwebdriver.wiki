@@ -109,15 +109,14 @@ int main(int argc, char *argv[])
     */
    
     /* Then setup and start webdriver */
-    /* See [Setup.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Setup.cc), as an example how to configure the QtWebDriver */
+    int startError = wd_setup(argc, argv); // See https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Setup.cc, as an example how to configure the QtWebDriver */
 
-    int startError = wd_setup(argc, argv);
 
     if (startError){
         std::cout << "Error while starting server, errorCode " << startError << std::endl;
         return startError;
     }
-    setQtSettings();
+
     return app.exec();
 }
 ```
