@@ -51,13 +51,6 @@ $ ls -l  out/bin/desktop/release/WebDriver
 $ ls -l  out/bin/desktop/release/WebDriver_noWebkit
 ```
 * Note 1: on Windows, `build.bat` will create a msvc project in `out\wd.sln` that should then be built in msvc.
-* Note 2: 
-QtWebDriver has no official support for Qt5.3+ yet. 
-Build on 5.3 was succeded with update of icu lib
-``` shell
-    $ sudo apt-get install libicu52
-    $ ./build.sh ./out
-```
 
 ## Run
 ### To run the prebuilt binaries
