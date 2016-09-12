@@ -51,6 +51,8 @@ $ ls -l  out/bin/desktop/release/WebDriver
 $ ls -l  out/bin/desktop/release/WebDriver_noWebkit
 ```
 * Note 1: on Windows, `build.bat` will create a msvc project in `out\wd.sln` that should then be built in msvc.
+* Note 2: QtWebDriver is not supported on QT versions >= 5.6, in which QtWebkit views are removed. 
+* Note 3: For webdriver support on QWebEngine, use the ChromeDriver included in QWebEngine.
 
 ## Run
 ### To run the prebuilt binaries
