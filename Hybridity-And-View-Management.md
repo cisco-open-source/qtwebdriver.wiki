@@ -168,7 +168,7 @@ public class Test extends TestCase {
  
         //Start WebDriver by reusing existing widget UI
         capability.setCapability("browserStartWindow", "*");
-        driver = new QtWebKitDriver(new URL(hubURL), capability);
+        driver = new RemoteWebDriver(new URL(hubURL), capability);
     }
  
     public void test() throws InterruptedException, IOException {
