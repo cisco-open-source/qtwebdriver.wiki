@@ -159,7 +159,7 @@ e.g:
 ``` java
 public class Test extends TestCase {
     QtWebKitDriver driver;
-    String hubURL = "http://localhost:9517";
+    String webDriverUrl = "http://192.168.0.2:9517";
  
     @Override
     protected void setUp() throws Exception {
@@ -168,7 +168,7 @@ public class Test extends TestCase {
  
         //Start WebDriver by reusing existing widget UI
         capability.setCapability("browserStartWindow", "*");
-        driver = new RemoteWebDriver(new URL(hubURL), capability);
+        driver = new RemoteWebDriver(new URL(webDriverUrl), capability);
     }
  
     public void test() throws InterruptedException, IOException {
