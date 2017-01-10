@@ -51,7 +51,7 @@ Resizes the current window
 Click events disabled in Visualizer. See Remote Visualizer
 13. Quit:  
 Quits the current session
-14. Source
+14. Source:
 Prints the page source the the text area
 
 ### Remote Visualizer
