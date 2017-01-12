@@ -85,7 +85,7 @@ To automate a pre-existing application, just start webdriver from the main of th
 
 Proceed as follows:
 * Add the QtWebDriver headers and librairies in the application build environment
-* In the applcation code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
+* In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
 * For example see:
  * [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc): a basic example of an application using QtWebDriver
