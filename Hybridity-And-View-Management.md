@@ -106,6 +106,7 @@ See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/html/page_views.htm
 <li>className
 <li>xpath 
 </ul>
+*: "id" attribute can be set by using QWidget.setObjectName.
 </td>
 <td>
 <ul>
@@ -114,7 +115,7 @@ See [Doxygen](http://cisco-open-source.github.io/qtwebdriver/html/page_views.htm
 <li>className
 <li>xpath*
 </ul>
-*: Since "id" attribute is not programatically accessible, to enable lookup by id, define "objectName" in QML.
+*: "id" attribute can be set by defining "objectName" in QML.
 </td></tr>
 <tr><td>Javascript Injection</td>
 <td>Y, as specified by W3C spec
