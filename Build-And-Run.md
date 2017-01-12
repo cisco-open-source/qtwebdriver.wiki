@@ -81,10 +81,11 @@ Once QtWebdriver is started, use a Selenium client to connect to it and automate
 
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
-In order to use QtWebDriver with your existing application you nee dto start if from the main of your app.
+To automate a pre-existing application, just start webdriver from the main of the application.
 
-Supposing you already have prebuilt the libraries of QtWebDriver, you can use them in you app like this:
-* Include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
+Proceed as follows:
+* Add the QtWebDriver headers and librairies in the application build environment
+* In the applcation code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
 * For example see:
  * [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc): a basic example of an application using QtWebDriver
