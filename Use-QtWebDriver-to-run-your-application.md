@@ -27,8 +27,7 @@ There are 2 ways
 * Example 1: A basic example of an application using QtWebDriver [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
 * Example 2: The changes needed to Qt-5.5/widgets/mainwindows/mainwindow to add QtWebDriver support
 * mainwindow.pro
-```
-hekra01@ubuntu:~/qtwebdriver$ diff -rupN o.pro n.pro 
+``` 
 --- mainwindowold.pro	2017-01-13 15:02:41.981524867 -0800
 +++ mainwindow.pro	2017-01-13 15:06:53.048081230 -0800
 @@ -1,6 +1,17 @@
@@ -36,15 +35,11 @@ hekra01@ubuntu:~/qtwebdriver$ diff -rupN o.pro n.pro
  
 -QT += widgets
 +QT += widgets quick
-+
 +INCLUDEPATH += /home/hekra01/qtwebdriver/out/dist/desktop/release/Test
 +INCLUDEPATH += /home/hekra01/qtwebdriver/out/dist/desktop/release/h
 +LIBS += -L/home/hekra01/qtwebdriver/out/dist/desktop/release/libs
 +LIBS += -lchromium_base -lWebDriver_core -lWebDriver_extension_qt_base -lWebDriver_extension_qt_quick -lWebDriver_extension_qt_quick_web -lWebDriver_extension_qt_web
-+DEFINES += QT_NO_SAMPLES="1"
- 
- HEADERS += colorswatch.h mainwindow.h toolbar.h
- SOURCES += colorswatch.cpp mainwindow.cpp toolbar.cpp main.cpp
++DEFINES += QT_NO_SAMPLES="1" 
 ```
 * main.cpp
 ```
