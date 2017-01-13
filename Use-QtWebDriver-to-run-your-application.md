@@ -14,7 +14,7 @@ $ ./WebDriver --verbose
 ```
 # If testing a native or hybrid application
 There are 2 ways
-### 1-Attach WebDriver to the running application
+### 1-WebDriver attach to the running application
 * Add the QtWebDriver headers and librairies in the application build environment
 * In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
@@ -69,9 +69,27 @@ Pros:
 Cons:
 * Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only
 
-### 2-Have WebDriver create the application
-
-
+### 2-WebDriver create the application
+1. Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
+```
+int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
+    webdriver::ViewCreator* webCreator,
+    webdriver::ViewCreator* qmlCreator,
+    CommandLine &cmd_line)
+{
+    if(widgetCreator != NULL)
+    {
+        widgetCreator->RegisterViewClass<MyWidgetClass>("MyWidgetClass");
+...
+```
+(See [Samples.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Samples.h) )
+* Rebuild Webdriver
+* Use Selenium to make WebDriver create you application:
+```
+    WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
+    // This will trigger creation of a MyWidgetClass
+    wd.get("qtwidget://MyWidgetClass");
+```
 
 
 
