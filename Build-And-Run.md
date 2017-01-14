@@ -81,39 +81,4 @@ Once QtWebdriver is started, use a Selenium client to connect to it and automate
 
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
-To automate a pre-existing application, just start webdriver from the main of the application (QtWebDriver needs to run in the same process as the application).
-
-Proceed as follows:
-* Add the QtWebDriver headers and librairies in the application build environment
-* In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
-* Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
-* For example see:
- * [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc): a basic example of an application using QtWebDriver
-```
-/**
- * This can be used as a template to insert QtWebDriver in an application code
- * QtWebdriver shoud be started in the same process as the QApplication
- */
-#include "Headers.h"
-
-int main(int argc, char *argv[])
-{
-    QApplication app(argc, argv);
-    /* 
-      Here goes more of the application specific code ...
-    */
-   
-    /* Then setup and start webdriver */
-    int startError = wd_setup(argc, argv);
-    if (startError){
-        std::cout << "Error while starting server, errorCode " << startError << std::endl;
-        return startError;
-    }
-
-    return app.exec();
-}
-```
-* Rebuild your application
-* Run you  application as usual. QtWebDriver will be started as well and listening on port `9517` by default
-* Then use Selenium or [WebDriverJS](WebDriverJS) to test your application
-* See [Command Line Switches](Command-Line-Switches) for the command line arguments supported by QtWebDriver.
+See [Use QtWebDriver to run your application](Use QtWebDriver to run your application)
