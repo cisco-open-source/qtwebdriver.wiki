@@ -1,7 +1,6 @@
-# If testing a plain html or qml application
+# Testing a plain html or qml application
 Then using the prebuilt Webdriver out of the box is enough.
 * Start WebDriver
-
 ```
 $ ./WebDriver --verbose
 ```
@@ -12,8 +11,11 @@ $ ./WebDriver --verbose
     // or
     driver.get("http://example.com/example.qml");
 ```
-# If testing a native or hybrid application
-There are 2 ways
+
+
+# Testing a native or hybrid application
+There are 2 ways:
+
 ### 1 - WebDriver attaches to the running application
 * Add the QtWebDriver headers and librairies in the application build environment
 * In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
@@ -67,7 +69,9 @@ Pros:
 * The application lifecylce is not impacted. It starts as it should, not on request of WebDriver
 
 Cons:
-* Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only
+* Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only.
+
+
 
 ### 2 - WebDriver creates the application
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
@@ -103,5 +107,9 @@ Cons:
 * The application lifecylce can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
 
 
+Also See
+* [WebDriverJS](WebDriverJS)
+* [Command Line Switches](Command-Line-Switches)
+* [Hybridity And View Management](Hybridity And View Management)
 
 
