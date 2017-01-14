@@ -14,7 +14,7 @@ $ ./WebDriver --verbose
 ```
 # If testing a native or hybrid application
 There are 2 ways
-### 1-WebDriver attach to the running application
+### 1 - WebDriver attaches to the running application
 * Add the QtWebDriver headers and librairies in the application build environment
 * In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
@@ -69,8 +69,8 @@ Pros:
 Cons:
 * Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only
 
-### 2-WebDriver create the application
-1. Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
+### 2 - WebDriver creates the application
+* Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
 ```
 int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
     webdriver::ViewCreator* webCreator,
@@ -83,13 +83,25 @@ int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
 ...
 ```
 (See [Samples.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Samples.h) )
-* Rebuild Webdriver
+* Rebuild Webdriver and rerun WebDriver
+```
+$ ./build.sh
+$ out/dist/desktop/release/bin/WebDriver --verbose
+```
 * Use Selenium to make WebDriver create you application:
 ```
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
     // This will trigger creation of a MyWidgetClass
     wd.get("qtwidget://MyWidgetClass");
 ```
+
+Pros:
+* Dont need to modify the application code
+
+Cons:
+* Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
+* The application lifecylce can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
+
 
 
 
