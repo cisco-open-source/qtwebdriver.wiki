@@ -29,7 +29,7 @@ There are 2 ways:
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
 * Example 1: A basic example of an application using QtWebDriver [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
-* Example 2: The changes needed to `Qt-5.5//Src/qtbase/examples/widgets/mainwindows/mainwindow` to add QtWebDriver support
+* Example 2: Add QtWebDriver support to `Qt-5.5//Src/qtbase/examples/widgets/mainwindows/mainwindow`
 * mainwindow.pro
 ``` 
 --- mainwindowold.pro	2017-01-13 15:02:41.981524867 -0800
