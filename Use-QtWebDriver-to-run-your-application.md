@@ -16,7 +16,7 @@ $ ./WebDriver --verbose
 # Testing a native or hybrid application
 There are 2 ways:
 
-### 1 - WebDriver attaches to the running application
+### Option 1: WebDriver attaches to the running application
 * Add the QtWebDriver headers and librairies in the application build environment
 * In the application code, include the headers: https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: https://github.com/cisco-open-source/qtwebdriver/wiki/Command-Line-Switches)
@@ -69,7 +69,7 @@ Pros:
 Cons:
 * Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only.
 
-### 2 - WebDriver creates the application
+### Option 2: WebDriver creates the application
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
 ```
 int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
