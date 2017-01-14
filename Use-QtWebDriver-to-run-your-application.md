@@ -10,6 +10,7 @@ $ ./WebDriver --verbose
     driver.get("http://example.com/example.html");
     // or
     driver.get("http://example.com/example.qml");
+    System.out.println("Plain HTML or QML page source:\n" + driver.getPageSource());
 ```
 
 
