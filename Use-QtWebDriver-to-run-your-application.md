@@ -98,6 +98,7 @@ $ out/dist/desktop/release/bin/WebDriver --verbose
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
+An example of adding Qt's Calculator application here: https://github.com/cisco-open-source/qtwebdriver/pull/27
 
 Pros:
 * No need to modify the application code
