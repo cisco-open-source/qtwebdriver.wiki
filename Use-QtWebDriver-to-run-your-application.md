@@ -24,6 +24,7 @@ There are 2 ways:
 * Use Selenium to open the application
 ```
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
+    System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
 * Example 1: A basic example of an application using QtWebDriver [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
@@ -93,6 +94,8 @@ $ out/dist/desktop/release/bin/WebDriver --verbose
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
     // This will trigger creation of a MyWidgetClass
     wd.get("qtwidget://MyWidgetClass");
+    System.out.println("Native page source:\n" + driver.getPageSource());
+    WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
 
 Pros:
