@@ -62,16 +62,12 @@ There are 2 ways:
 +    wd_setup(argc, argv);
      MainWindow mainWin(customSizeHints);
 ```
-* See [Command Line Switches](Command-Line-Switches) for the command line arguments supported by QtWebDriver.
-
 Pros:
 * Easy to setup
 * The application lifecylce is not impacted. It starts as it should, not on request of WebDriver
 
 Cons:
 * Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only.
-
-
 
 ### 2 - WebDriver creates the application
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
@@ -100,7 +96,7 @@ $ out/dist/desktop/release/bin/WebDriver --verbose
 ```
 
 Pros:
-* Dont need to modify the application code
+* No need to modify the application code
 
 Cons:
 * Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
