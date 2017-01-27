@@ -1,4 +1,4 @@
-* **Javascript expressions can locate QML elements by objectName:** 
+* **QQmlApplicationEngine support:** 
    
     QQmlApplicationEngine can also be used with QtWebDriver.
 
