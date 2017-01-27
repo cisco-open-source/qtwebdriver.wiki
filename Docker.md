@@ -4,7 +4,9 @@ QtWebDriver can be deployed using this [Dockerfile](https://github.com/cisco-ope
 The Dockerfile build QtWebdriver for Qt5.4.
 The supported build arguments are:
 * QPA_PLATFORM: specifies the QPA platform. Defaults to `offscreen` for headless testing
-
+```
+$ docker build --rm=true --no-cache -t qtwebdriver docker
+```
 ### Run
 The Dockerfile runs the `WebDriver` on the default port `9517`.
 
