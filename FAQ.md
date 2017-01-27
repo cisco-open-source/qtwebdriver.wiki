@@ -1,3 +1,9 @@
+* **How to use QtWebDriver in headless mode?** 
+
+    This can be dealt with at host level, Qt level or using docker. 
+
+    See https://github.com/cisco-open-source/qtwebdriver/issues/29 for each option.
+    
 * **How to simulete KeyPress auto repeat?** 
 
 	When processing:
