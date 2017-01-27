@@ -1,3 +1,9 @@
+* **Javascript expressions can locate QML elements by objectName:** 
+   
+    QQmlApplicationEngine can also be used with QtWebDriver.
+
+    e.g: https://github.com/cisco-open-source/qtdeclarative/pull/1
+
 * **Javascript expressions can locate QML elements by objectName:** https://github.com/cisco-open-source/qtwebdriver/issues/6
 
     Use `ObjectNameUtils.findChild()` in Javascript expressions to access qml elements by objectName.
