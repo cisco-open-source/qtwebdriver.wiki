@@ -1,5 +1,10 @@
 QtWebDriver can be deployed using this [Dockerfile](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/docker/Dockerfile).
 
+### Pull
+```
+$ docker pull hekra01/qtwebdriver
+```
+
 ### Build
 The Dockerfile build QtWebdriver for Qt5.4.
 The supported build arguments are:
@@ -7,7 +12,7 @@ The supported build arguments are:
  
  Defaults to `offscreen` for headless testing
 
-e.g: Build image
+e.g: Build image:
 ```
 $ docker build --rm=true --no-cache -t qtwebdriver docker
 ```
