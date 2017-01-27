@@ -3,7 +3,11 @@ QtWebDriver can be deployed using this [Dockerfile](https://github.com/cisco-ope
 ### Build
 The Dockerfile build QtWebdriver for Qt5.4.
 The supported build arguments are:
-* QPA_PLATFORM: specifies the QPA platform. Defaults to `offscreen` for headless testing
+* QPA_PLATFORM: specifies the QPA platform. 
+ 
+ Defaults to `offscreen` for headless testing
+
+e.g: Build image
 ```
 $ docker build --rm=true --no-cache -t qtwebdriver docker
 ```
