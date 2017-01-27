@@ -8,9 +8,7 @@ $ docker pull hekra01/qtwebdriver
 ### Build
 The Dockerfile build QtWebdriver for Qt5.4.
 The supported build arguments are:
-* QPA_PLATFORM: specifies the QPA platform. 
- 
- Defaults to `offscreen` for headless testing
+* QPA_PLATFORM: specifies the QPA platform, and defaults to `offscreen` for headless testing
 
 e.g: Build image:
 ```
