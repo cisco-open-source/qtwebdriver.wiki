@@ -1,4 +1,6 @@
 ## Build
+* For Dockerized QtWebDriver see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker), otherwise, to build manually, see below.
+
 * Required tools: 
     * Python 2.7.2+
     * Qt 4.8.2+ or Qt 5.x
@@ -55,7 +57,6 @@ $ ls -l  out/bin/desktop/release/WebDriver_noWebkit
 * Note 1: on Windows, `build.bat` will create a msvc project in `out\wd.sln` that should then be built in msvc.
 * Note 2: QtWebDriver is not supported on QT versions >= 5.6, in which QtWebkit views are removed. 
 * Note 3: For webdriver support on QWebEngine, use the ChromeDriver included in QWebEngine.
-* Note 5: A sample [Dockerfile](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/docker/Dockerfile)
 
 
 ## Run
