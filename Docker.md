@@ -6,16 +6,6 @@ The latest image is available on [Dockerhub](https://hub.docker.com/r/hekra01/qt
 $ docker pull hekra01/qtwebdriver
 ```
 
-### Build
-The Dockerfile build QtWebdriver for Qt5.4.
-
-The supported build arguments are:
-* QPA_PLATFORM: specifies the QPA platform, and defaults to `offscreen` for headless testing
-
-e.g: Build image:
-```
-$ docker build --rm=true --no-cache -t hekra01/qtwebdriver docker
-```
 ### Run
 The usual [WebDriver command line parameters](Command-Line-Switches) are accepted by the container.
 
