@@ -21,7 +21,12 @@ The Dockerfile runs the `WebDriver` on the default port `9517`.
 
 The usual [WebDriver command line parameters](Command-Line-Switches) are accepted by the container.
 
-e.g: Run QtWebDriver in `verbose` mode on port `9520` and map the port `9520` to the host port `9530`.
+Examples: 
+* Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
 ```
-$ docker run -ti --rm -p 9530:9517 qtwebdriver:latest --port 9520 --verbose
+$ docker run -ti --rm -p 9530:9517 qtwebdriver:latest --verbose
+```
+* Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530`.
+```
+$ docker run -ti --rm -p 9530:9520 qtwebdriver:latest --port 9520 --verbose
 ```
