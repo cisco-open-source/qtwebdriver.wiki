@@ -24,7 +24,7 @@ $ docker run -tid -p 9530:9517 hekra01/qtwebdriver:latest --verbose
 ```
 $ docker run -tid -p 9530:9520 hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
-* Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530` in headed mode (GUI visible).
+* Same as previous run, in "headed" mode (GUI visible).
 ```
 $ docker run -tid -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
