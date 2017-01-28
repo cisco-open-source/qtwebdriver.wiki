@@ -1,7 +1,7 @@
 QtWebDriver can be deployed using this [Dockerfile](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/docker/Dockerfile).
 
 ### Pull
-The latest image is available on [Dockerhub](https://hub.docker.com/r/hekra01/qtwebdriver) /  [DockerCloud](https://cloud.docker.com/app/hekra01/repository/docker/hekra01/qtwebdriver/general).
+The latest image is available on [Dockerhub](https://hub.docker.com/r/hekra01/qtwebdriver).
 ```
 $ docker pull hekra01/qtwebdriver
 ```
