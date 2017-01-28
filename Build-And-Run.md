@@ -28,7 +28,7 @@ $ cat wd.gypi
 'variables': {
     'QT5': '1', # change to '0' to disable Qt5
     'WD_CONFIG_QWIDGET_BASE': '1', # 1 to support widget or hybrid web
-    'WD_CONFIG_WEBKIT': '1', #1 to support Web views
+    'WD_CONFIG_WEBKIT': '1', #1 to support QtWebkit. Set to '0' on Qt >= 5.6 or for widget only builds
     'WD_CONFIG_QUICK': '1', #1 to support QML
     'WD_BUILD_MONGOOSE': '1', #1 to inline mongoose code in WebDriver libraries. Leave as is.
     'WD_CONFIG_PLAYER': '0', #For Qt5 only. If the Qt build includes QtMultimedia, then setting this field to 1 will enable to driving QMediaPlayer. See https://github.com/cisco-open-source/qtwebdriver/wiki/Media-Commands
