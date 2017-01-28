@@ -14,7 +14,7 @@ The supported build arguments are:
 
 e.g: Build image:
 ```
-$ docker build --rm=true --no-cache -t qtwebdriver docker
+$ docker build --rm=true --no-cache -t hekra01/qtwebdriver docker
 ```
 ### Run
 The usual [WebDriver command line parameters](Command-Line-Switches) are accepted by the container.
@@ -28,13 +28,13 @@ To run in headed mode unset `QT_QPA_PLATFORM`.
 ### Examples
 * Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
 ```
-$ docker run -ti --rm -p 9530:9517 qtwebdriver:latest --verbose
+$ docker run -ti --rm -p 9530:9517 hekra01/qtwebdriver:latest --verbose
 ```
 * Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530`.
 ```
-$ docker run -ti --rm -p 9530:9520 qtwebdriver:latest --port 9520 --verbose
+$ docker run -ti --rm -p 9530:9520 hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
 * Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530` in headed mode (GUI visible).
 ```
-$ docker run -ti --rm -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix qtwebdriver:latest --port 9520 --verbose
+$ docker run -ti --rm -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
