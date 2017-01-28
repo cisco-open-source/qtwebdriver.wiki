@@ -4,7 +4,7 @@
 
  * On a linux host: 
      * By using the offscreen QPA :`$ QT_QPA_PLATFORM=offscreen WebDriver --verbose`
-     * By using xvfb: `$ sudo apt-get install xvfb && xvfb-run -a WebDriver --verbose`
+     * Or by using xvfb: `$ sudo apt-get install xvfb && xvfb-run -a WebDriver --verbose`
  * Or using Docker: 
     The QtWebDriver container runs by default in headless mode.
 
