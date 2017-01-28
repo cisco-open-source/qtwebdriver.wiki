@@ -17,9 +17,13 @@ e.g: Build image:
 $ docker build --rm=true --no-cache -t qtwebdriver docker
 ```
 ### Run
-The Dockerfile runs the `WebDriver` on the default port `9517`.
-
 The usual [WebDriver command line parameters](Command-Line-Switches) are accepted by the container.
+
+By default the container runs QtWebdriver:
+* on the default port `9517` 
+* in headless mode (QT_QPA_PLATFORM=offscreen).
+
+To run in headed mode unset QT_QPA_PLATFORM.
 
 ### Examples
 * Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
@@ -29,4 +33,8 @@ $ docker run -ti --rm -p 9530:9517 qtwebdriver:latest --verbose
 * Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530`.
 ```
 $ docker run -ti --rm -p 9530:9520 qtwebdriver:latest --port 9520 --verbose
+```
+* Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530` in headed mode (GUI visible).
+```
+$ docker run -ti --rm -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix qtwebdriver:latest --port 9520 --verbose
 ```
