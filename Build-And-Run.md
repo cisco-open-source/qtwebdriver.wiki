@@ -39,7 +39,7 @@ $ cat wd.gypi
  },
 }
 ```
-Note: In Qt versions >= 5.6, QtWebkit and QWebView have been removed, so `WD_CONFIG_WEBKIT`should be set to `0` in order to build. QtWebdriver only supports QtWidget and QML for such versions.
+Note: In Qt versions >= 5.6, QtWebkit and QWebView have been removed, so `WD_CONFIG_WEBKIT`should be set to `0` in order to build. QtWebdriver only supports QtWidget and QML for such versions. Consequently, for such Qt versions, `WD_CONFIG_WEBKIT` should be set to `0`
 
 Sample configuration files here, for [Qt5](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/qt5_sample_config.gypi) and [Qt4](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/qt4_sample_config.gypi)
 
