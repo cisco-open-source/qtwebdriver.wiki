@@ -21,9 +21,9 @@ The usual [WebDriver command line parameters](Command-Line-Switches) are accepte
 
 By default the container runs QtWebdriver:
 * on the default port `9517` 
-* in headless mode (QT_QPA_PLATFORM=offscreen).
+* in headless mode (`QT_QPA_PLATFORM=offscreen`).
 
-To run in headed mode unset QT_QPA_PLATFORM.
+To run in headed mode unset `QT_QPA_PLATFORM`.
 
 ### Examples
 * Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
