@@ -2,7 +2,13 @@
 
     This can be dealt with at host level, Qt level or using docker. 
 
-    See https://github.com/cisco-open-source/qtwebdriver/issues/29 for each option.
+ * On a linux host: 
+     * By using the offscreen QPA :`$ QT_QPA_PLATFORM=offscreen WebDriver --verbose`
+     * By using xvfb: `$ sudo apt-get install xvfb && xvfb-run -a WebDriver --verbose`
+ * Or using Docker: 
+    The QtWebDriver container runs by default in headless mode.
+
+    See: https://github.com/cisco-open-source/qtwebdriver/wiki/Docker
     
 * **How to simulete KeyPress auto repeat?** 
 
