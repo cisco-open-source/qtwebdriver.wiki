@@ -29,3 +29,7 @@ $ docker run -tid -p 9530:9520 hekra01/qtwebdriver:latest --port 9520 --verbose
 $ xhost +
 $ docker run -tid -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
+* Exampple 4: Run QtWebDriver in `verbose` mode, with web inspector on default ports (9517 and 9222).
+```
+$ docker run -tid -p 9517:9517 -p 9222:9222 hekra01/qtwebdriver:latest --verbose --wi-server
+```
