@@ -13,18 +13,18 @@ By default the container runs QtWebdriver:
 * on the default port `9517` 
 * in headless mode (`QT_QPA_PLATFORM=offscreen`).
 
-To run in headed mode unset `QT_QPA_PLATFORM`.
+To run in headed mode unset `QT_QPA_PLATFORM`, see Example3 below.
 
 ### Examples
-* Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
+* Exampple 1: Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
 ```
 $ docker run -tid -p 9530:9517 hekra01/qtwebdriver:latest --verbose
 ```
-* Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530`.
+* Exampple 2: Run QtWebDriver in `verbose` mode on port `9520` and map to host port `9530`.
 ```
 $ docker run -tid -p 9530:9520 hekra01/qtwebdriver:latest --port 9520 --verbose
 ```
-* Same as previous run, in "headed" mode (GUI visible).
+* Exampple 3: Same as previous run, in "headed" mode (GUI visible).
 ```
 $ xhost +
 $ docker run -tid -p 9530:9520 -e QT_QPA_PLATFORM= -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix hekra01/qtwebdriver:latest --port 9520 --verbose
