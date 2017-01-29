@@ -13,7 +13,7 @@ By default the container runs QtWebdriver:
 * on the default port `9517` 
 * in headless mode (`QT_QPA_PLATFORM=offscreen`).
 
-To run in headed mode unset `QT_QPA_PLATFORM`, see Example3 below.
+To run in headed mode unset `QT_QPA_PLATFORM`, see Example 3 below.
 
 ### Examples
 * Exampple 1: Run QtWebDriver in `verbose` mode on the default webdriver port `9517` and map to host port `9530`.
