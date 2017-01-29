@@ -1,5 +1,5 @@
 ## Docker
-* For Dockerized QtWebDriver see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker), otherwise, to build manually, see below.
+* For the dockerized QtWebDriver see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker), otherwise, to build manually, see below.
 
 ## Build
 * Required tools: 
