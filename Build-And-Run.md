@@ -1,6 +1,7 @@
-## Build
+## Docker
 * For Dockerized QtWebDriver see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker), otherwise, to build manually, see below.
 
+## Build
 * Required tools: 
     * Python 2.7.2+
     * Qt 4.8.2+ or Qt 5.x
