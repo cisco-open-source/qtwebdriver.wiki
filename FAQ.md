@@ -8,7 +8,7 @@
  * Or using Docker: 
     The QtWebDriver container runs by default in headless mode, see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker)
     
-* **How to simulete KeyPress auto repeat?** 
+* **How to simulate KeyPress auto repeat?** 
 
 	When processing:
 	* `/session/:sessionId/keys`
