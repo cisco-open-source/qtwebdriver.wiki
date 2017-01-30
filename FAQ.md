@@ -6,9 +6,7 @@
      * By using the offscreen QPA :`$ QT_QPA_PLATFORM=offscreen WebDriver --verbose`
      * Or by using xvfb: `$ sudo apt-get install xvfb && xvfb-run -a WebDriver --verbose`
  * Or using Docker: 
-    The QtWebDriver container runs by default in headless mode.
-
-    See [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker)
+    The QtWebDriver container runs by default in headless mode, see [Docker](https://github.com/cisco-open-source/qtwebdriver/wiki/Docker)
     
 * **How to simulete KeyPress auto repeat?** 
 
