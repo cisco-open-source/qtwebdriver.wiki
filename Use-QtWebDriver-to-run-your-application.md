@@ -21,7 +21,7 @@ There are 2 ways:
 * Add the QtWebDriver headers and librairies in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: [Command Line Switches](Command-Line-Switches))
-* Rebuild an run your application, thi swill start QtWebDriver
+* Rebuild an run your application, this will start QtWebDriver
 * Use Selenium to open the application
 ```
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
