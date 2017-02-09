@@ -20,8 +20,8 @@ $ cd qtwebdriver
 
 * Create a configuration file wd.gypi, e.g:
 ``` shell
-# copy wd_common.gypi then edit it and adjust paths 
-$ cp wd_common.gypi wd.gypi
+# copy a sample configuration file and adjust paths 
+$ cp qt5_sample_config.gypi wd.gypi
 $ vi
 # ...edit, e.g: 
 $ cat wd.gypi
