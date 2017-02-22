@@ -10,7 +10,7 @@ This was however not the case for QtWebkit.
 
 This project's objectives were not only to address this issue, but also to extend WebDriver's automation capabilities beyond HTML5, to all Qt-based applications.
 
-QtWebDriver is a server implementation of this specification for Qt, based on the chromium automation framework.
+QtWebDriver is an implementation of this specification for Qt, based on the chromium automation framework.
 
 QtWebDriver enables Selenium clients to control and navigate seamlessly between HTML5, QML, Widget and Scene-based UIs, or any hybrid thereof.
 
