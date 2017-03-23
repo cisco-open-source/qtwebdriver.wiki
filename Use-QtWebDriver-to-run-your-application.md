@@ -18,9 +18,9 @@ $ ./WebDriver --verbose
 There are 2 ways:
 
 ### Option 1: WebDriver attaches to the running application
-* Add the QtWebDriver headers and librairies in the application build environment
+* Add the QtWebDriver headers and libraries in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
-* Call the `wd_setup(argc, argv)` function with the parameters you want (See ful argument list: [Command Line Switches](Command-Line-Switches))
+* Call the `wd_setup(argc, argv)` function with the parameters you want (See full argument list: [Command Line Switches](Command-Line-Switches))
 * Rebuild an run your application, this will start QtWebDriver
 * Use Selenium to open the application
 ```
@@ -66,10 +66,10 @@ There are 2 ways:
 ```
 Pros:
 * Easy to setup
-* The application lifecylce is not impacted. It starts as it should, not on request of WebDriver
+* The application lifecycle is not impacted. It starts as it should, not on request of WebDriver
 
 Cons:
-* Need to modify the application code in order to run webdriver. But a such additional code can be flagged for test build only.
+* Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
 
 ### Option 2: WebDriver creates the application
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
@@ -90,7 +90,7 @@ int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
 $ ./build.sh
 $ out/dist/desktop/release/bin/WebDriver --verbose
 ```
-* Use Selenium to make WebDriver create you application:
+* Use Selenium to make WebDriver create your application:
 ```
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
     // This will trigger creation of a MyWidgetClass
@@ -105,12 +105,12 @@ Pros:
 
 Cons:
 * Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
-* The application lifecylce can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
+* The application lifecycle can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
 
 
 Also See
 * [WebDriverJS](WebDriverJS)
 * [Command Line Switches](Command-Line-Switches)
-* [Hybridity And View Management](Hybridity And View Management)
+* [Hybridity And View Management](Hybridity-And-View-Management)
 
 
