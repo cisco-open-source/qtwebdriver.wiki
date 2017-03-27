@@ -36,7 +36,7 @@ The path to the web server configuration json file, e.g
 }
 ```
 * `whitelist`  
-Path to the whitelist xml file. See WhiteList
+Path to the whitelist xml file. See [[WhiteList | Command-White-List]]
 * `wi-server`  
 If true, web inspector will be enabled (default: `false`)  
 * `wi-port`  
