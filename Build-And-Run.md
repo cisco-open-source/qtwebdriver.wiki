@@ -88,3 +88,12 @@ Once QtWebdriver is started, use a Selenium client to connect to it and automate
 See [Releases](https://github.com/cisco-open-source/qtwebdriver/releases/) to download the pre-built exes
 ### To build and run your own binary
 See [Use QtWebDriver to run your application](Use-QtWebDriver-to-run-your-application)
+
+## Check it works
+
+To check if the WebDriver server is running you can send an HTTP GET request to `/status` on the configured port (`9517` by default). For example with [curl](https://curl.haxx.se/) you can run:
+
+```shell
+$ curl localhost:9517/status
+{"status":0,"value":{"build":{"revision":"WebDriver-cisco-cmt-1.3.0-64-gaadf6acdee","time":"Marversion":"1.3.3"},"os":{"arch":"x86_64","name":"Linux","version":"4.4.0-66-generic"}}}
+```
