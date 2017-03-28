@@ -17,7 +17,16 @@ $ ./WebDriver --verbose
 # Testing a native or hybrid application
 There are 2 ways:
 
-### Option 1: WebDriver attaches to the running application
+## Option 1: WebDriver attaches to the running application
+
+Pros:
+* Easy to setup
+* The application lifecycle is not impacted. It starts as it should, not on request of WebDriver
+
+Cons:
+* Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
+
+Instructions:
 * Add the QtWebDriver headers and libraries in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See full argument list: [Command Line Switches](Command-Line-Switches))
@@ -29,8 +38,10 @@ There are 2 ways:
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
-* Example 1: A basic example of an application using QtWebDriver [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc)
-* Example 2: Add QtWebDriver support to `Qt-5.5//Src/qtbase/examples/widgets/mainwindows/mainwindow`
+### Example 1: A basic example of an application using QtWebDriver
+See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
+
+### Example 2: Add QtWebDriver support to `Qt-5.5//Src/qtbase/examples/widgets/mainwindows/mainwindow`
 * mainwindow.pro
 ``` 
 --- mainwindowold.pro	2017-01-13 15:02:41.981524867 -0800
@@ -65,14 +76,19 @@ There are 2 ways:
 +    wd_setup(argc, argv);
      MainWindow mainWin(customSizeHints);
 ```
+
+
+## Option 2: WebDriver creates the application
+
 Pros:
-* Easy to setup
-* The application lifecycle is not impacted. It starts as it should, not on request of WebDriver
+* No need to modify the application code
 
 Cons:
-* Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
+* Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
+* The application lifecycle can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
 
-### Option 2: WebDriver creates the application
+
+Instructions:
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
 ```
 int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
@@ -99,17 +115,11 @@ $ out/dist/desktop/release/bin/WebDriver --verbose
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
-Example 1: Adding Qt's Calculator application to QtWebDriver: https://github.com/cisco-open-source/qtwebdriver/pull/27
-
-Pros:
-* No need to modify the application code
-
-Cons:
-* Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
-* The application lifecycle can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
+### Example: Adding Qt's Calculator application to QtWebDriver
+See [here](https://github.com/cisco-open-source/qtwebdriver/pull/27).
 
 
-Also See
+# See Also
 * [WebDriverJS](WebDriverJS)
 * [Command Line Switches](Command-Line-Switches)
 * [Hybridity And View Management](Hybridity-And-View-Management)
