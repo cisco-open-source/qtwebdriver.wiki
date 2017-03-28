@@ -21,6 +21,7 @@ There are 2 ways:
 * Add the QtWebDriver headers and libraries in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See full argument list: [Command Line Switches](Command-Line-Switches))
+* In *your application's* build system set appropriate `#defines` for features required from QtWebDriver (e.g. to add support for `QWebView` define `WD_ENABLE_WEB_VIEW=1`, to disable sampling define `QT_NO_SAMPLES` with any value). This is necessary because these values are used in `Headers.h` which is compiled into your application.
 * Rebuild an run your application, this will start QtWebDriver
 * Use Selenium to open the application
 ```
