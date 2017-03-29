@@ -32,12 +32,14 @@ Instructions:
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See full argument list: [Command Line Switches](Command-Line-Switches))
 * In *your application's* build system set appropriate `#defines` for features required from QtWebDriver (e.g. to add support for `QWebView` define `WD_ENABLE_WEB_VIEW=1`, to disable sampling define `QT_NO_SAMPLES` with any value). This is necessary because these values are used in `Headers.h` which is compiled into your application.
 * Rebuild an run your application, this will start QtWebDriver
-* Use Selenium to open the application
-```
+* Connect your Selenium session to the QtWebDriver server running inside your application, e.g. in Java:
+    ```
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
-```
+    ```
+    Note that we connect to it as a generic "remote" web driver rather than any particular browser.
+
 ### Example 1: A basic example of an application using QtWebDriver
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
 
