@@ -4,12 +4,12 @@ However to run the QtWebdriver test suites proceed as follows:
 
 * Checkout the modified selenium version (based on Selenium 2.43.1):
 ```
+$ cd /home/user
 $ git checkout https://github.com/cisco-open-source/selenium.git
-$ cd selenium
 ````
 * Set environment variables:
 ```
-# set the path to the qtwebdriver exe
+# Set the path to the qtwebdriver exe; e.g:
 $ export qtwebdriver=/home/user/qtwebdriver/out/desktop/release/Default/WebDriver
 
 # set LD_LIBRARY_PATH
@@ -17,6 +17,7 @@ $ export LD_LIBRARY_PATH=/home/user/qt/lib:$LD_LIBRARY_PATH
 ```
 * Run test suites (Note the tests require ant 1.8.2 installed to work properly)
 ```
+$ cd /home/user/selenium
 $ ./go test_qtwebkit --trace
 ```
 * The test results are in `build/test_logs`
