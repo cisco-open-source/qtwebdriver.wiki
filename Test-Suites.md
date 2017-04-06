@@ -9,7 +9,7 @@ $ git checkout https://github.com/cisco-open-source/selenium.git
 ````
 * Set environment variables:
 ```
-# Set the path to the qtwebdriver exe; e.g:
+# Set the path to the qtwebdriver exe, e.g:
 $ export qtwebdriver=/home/user/qtwebdriver/out/desktop/release/Default/WebDriver
 
 # set LD_LIBRARY_PATH
