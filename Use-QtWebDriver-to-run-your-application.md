@@ -43,42 +43,8 @@ Instructions:
 ### Example 1: A basic example of an application using QtWebDriver
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
 
-### Example 2: Add QtWebDriver support to `Qt-5.5//Src/qtbase/examples/widgets/mainwindows/mainwindow`
-* mainwindow.pro
-``` 
---- mainwindowold.pro	2017-01-13 15:02:41.981524867 -0800
-+++ mainwindow.pro	2017-01-13 15:06:53.048081230 -0800
-@@ -1,6 +1,17 @@
- TEMPLATE = app
- 
--QT += widgets
-+QT += widgets quick
-+INCLUDEPATH += /home/hekra01/qtwebdriver/out/dist/desktop/release/Test
-+INCLUDEPATH += /home/hekra01/qtwebdriver/out/dist/desktop/release/h
-+LIBS += -L/home/hekra01/qtwebdriver/out/dist/desktop/release/libs
-+LIBS += -lchromium_base -lWebDriver_core -lWebDriver_extension_qt_base -lWebDriver_extension_qt_quick -lWebDriver_extension_qt_quick_web -lWebDriver_extension_qt_web
-+DEFINES += QT_NO_SAMPLES="1" 
-```
-* main.cpp
-```
---- mainold.cpp	2017-01-13 15:46:00.327079422 -0800
-+++ main.cpp	2017-01-13 15:45:33.663764896 -0800
-@@ -32,6 +32,7 @@
- ****************************************************************************/
- 
- #include "mainwindow.h"
-+#include "Headers.h"
- 
- #include <QApplication>
- #include <QPainterPath>
-@@ -149,6 +150,7 @@ int main(int argc, char **argv)
- {
-     QApplication app(argc, argv);
-     QMap<QString, QSize> customSizeHints = parseCustomSizeHints(argc, argv);
-+    wd_setup(argc, argv);
-     MainWindow mainWin(customSizeHints);
-```
-
+### Example 2: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
+See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
 
 ## Option 2: WebDriver creates the application
 
