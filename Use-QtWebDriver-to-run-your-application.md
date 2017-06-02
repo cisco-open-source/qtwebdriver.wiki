@@ -32,7 +32,7 @@ See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/s
 **Example 2**: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
 See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
 
-Instructions:
+**Instructions**:
 * Add the QtWebDriver headers and libraries in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
 * Call the `wd_setup(argc, argv)` function with the parameters you want (See full argument list: [Command Line Switches](Command-Line-Switches))
@@ -59,7 +59,7 @@ Instructions:
 See [here](https://github.com/cisco-open-source/qtwebdriver/pull/27).
 
 
-Instructions:
+**Instructions**:
 * Modify [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc) to register your application:
 ```
 int wd_samples_setup(webdriver::ViewCreator* widgetCreator,
