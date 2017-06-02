@@ -26,6 +26,12 @@ Pros:
 Cons:
 * Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
 
+Example 1: A basic example of an application using QtWebDriver
+See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
+
+Example 2: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
+See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
+
 Instructions:
 * Add the QtWebDriver headers and libraries in the application build environment
 * In the application code, include the headers: [Headers.h](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/Headers.h)
@@ -40,12 +46,6 @@ Instructions:
     ```
     Note that we connect to it as a generic "remote" web driver rather than any particular browser.
 
-### Example 1: A basic example of an application using QtWebDriver
-See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
-
-### Example 2: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
-See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
-
 ## Option 2: WebDriver creates the application
 
 Pros:
@@ -54,6 +54,9 @@ Pros:
 Cons:
 * Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
 * The application lifecycle can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
+
+Example: Adding Qt's Calculator application to QtWebDriver
+See [here](https://github.com/cisco-open-source/qtwebdriver/pull/27).
 
 
 Instructions:
@@ -83,9 +86,6 @@ $ out/dist/desktop/release/bin/WebDriver --verbose
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
 ```
-### Example: Adding Qt's Calculator application to QtWebDriver
-See [here](https://github.com/cisco-open-source/qtwebdriver/pull/27).
-
 
 # See Also
 * [WebDriverJS](WebDriverJS)
