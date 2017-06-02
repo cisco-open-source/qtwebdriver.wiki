@@ -19,17 +19,17 @@ There are 2 ways:
 
 ## Option 1: WebDriver attaches to the running application
 
-Pros:
+**Pros**:
 * Easy to setup
 * The application lifecycle is not impacted. It starts as it should, not on request of WebDriver
 
-Cons:
+**Cons**:
 * Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
 
-Example 1: A basic example of an application using QtWebDriver
+**Example 1**: A basic example of an application using QtWebDriver
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
 
-Example 2: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
+**Example 2**: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
 See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
 
 Instructions:
@@ -48,14 +48,14 @@ Instructions:
 
 ## Option 2: WebDriver creates the application
 
-Pros:
+**Pros**:
 * No need to modify the application code
 
-Cons:
+**Cons**:
 * Need to modify the WebDriver build to add the application classes. It must be possible to build the application using the WebDriver build system
 * The application lifecycle can be impacted. WebDriver will call the default constructor of the application class, not knowing about any parameters or preconditions.
 
-Example: Adding Qt's Calculator application to QtWebDriver
+**Example**: Adding Qt's Calculator application to QtWebDriver
 See [here](https://github.com/cisco-open-source/qtwebdriver/pull/27).
 
 
