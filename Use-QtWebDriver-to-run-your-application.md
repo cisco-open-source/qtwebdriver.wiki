@@ -27,10 +27,14 @@ There are 2 ways:
 * Need to modify the application code in order to run WebDriver. But a such additional code can be flagged for test build only.
 
 **Example 1**: A basic example of an application using QtWebDriver
+
 See [main.cc](https://github.com/cisco-open-source/qtwebdriver/blob/WD_1.X_dev/src/Test/main.cc).
 
-**Example 2**: Add QtWebDriver support to qtbase/examples/widgets/mainwindows/mainwindow
-See this [PR](https://github.com/cisco-open-source/qtbase/pull/1)
+**Example 2**: Add QtWebDriver support to `qtbase/examples/widgets/mainwindows/mainwindow`.
+
+See example for:
+* [Linux](https://github.com/cisco-open-source/qtbase/pull/1)
+* [Windows](https://github.com/cisco-open-source/qtbase/pull/2)
 
 **Instructions**:
 * Add the QtWebDriver headers and libraries in the application build environment
