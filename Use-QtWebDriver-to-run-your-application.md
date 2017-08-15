@@ -44,6 +44,9 @@ See example for:
 * Rebuild an run your application, this will start QtWebDriver
 * Connect your Selenium session to the QtWebDriver server running inside your application, e.g. in Java:
     ```
+    DesiredCapabilities capability = new DesiredCapabilities();
+    //Start WebDriver by reusing existing widget UI
+    capability.setCapability("browserStartWindow", "*");
     WebDriver driver = new RemoteWebDriver(new URL("http://192.168.24.1:9517"), capabilities);
     System.out.println("Native page source:\n" + driver.getPageSource());
     WebElement elt = driver.findElement(By.xpath("//QTextEdit"));
