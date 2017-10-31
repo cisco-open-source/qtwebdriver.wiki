@@ -11,6 +11,7 @@ Example build in Ubuntu 14.04:
 ``` shell
     $ sudo apt-get install g++ gyp
 ```
+On Windows, you will need MSVC and gyp: https://chromium.googlesource.com/external/gyp
 
 * Clone QtWebdriver
 ``` shell
